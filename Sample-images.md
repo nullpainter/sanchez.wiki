@@ -2,7 +2,7 @@
 
 Relayed from GOES 17:
 
-<a href="https://github.com/nullpainter/sanchez/blob/master/Documentation/sample-output-h.jpg">
+<a href="https://github.com/nullpainter/sanchez/blob/master/Documentation/sample-output-h.jpg?raw=true">
 <img src="https://github.com/nullpainter/sanchez/blob/master/Documentation/sample-output-h.jpg?raw=true" width="400" title="Himawari 8"/> 
 </a>
 
