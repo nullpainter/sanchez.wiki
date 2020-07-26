@@ -1,3 +1,5 @@
+This is a gallery of images created via Sanchez. Click to embiggen.
+
 # Himawari 8
 
 Relayed from GOES 17:
