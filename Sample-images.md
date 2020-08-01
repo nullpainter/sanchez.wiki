@@ -29,6 +29,6 @@ With and without overlay:
 
 # GOES 16
 
-<a href="https://github.com/nullpainter/sanchez/blob/master/Documentation/GOES-16.jpg?raw=true">
+<a href="https://github.com/nullpainter/sanchez/blob/master/Documentation/GOES-16.JPG?raw=true">
 <img src="https://github.com/nullpainter/sanchez/blob/master/Documentation/GOES-16-thumb.jpg?raw=true" title="Himawari 8"/> 
 </a>
