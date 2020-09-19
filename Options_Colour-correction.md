@@ -6,9 +6,9 @@ Tint is applied using the `-t / --tint` argument, with or without the leading `#
 
 Examples, using `#244456`, `#0e3b66`, and `#03517d`, respectively:
 
-<a href="/nullpainter/sanchez/blob/master/Documentation/tint/244456.jpg"><img src="/nullpainter/sanchez/blob/master/Documentation/tint/thumbs/244456.jpg" alt="#244456"/></a>
-<a href="/nullpainter/sanchez/blob/master/Documentation/tint/0e3b66.jpg"><img src="/nullpainter/sanchez/blob/master/Documentation/tint/thumbs/0e3b66.jpg" alt="#0e3b66"/></a>
-<a href="/nullpainter/sanchez/blob/master/Documentation/tint/03517d.jpg"><img src="/nullpainter/sanchez/blob/master/Documentation/tint/thumbs/03517d.jpg" alt="#03517d"/></a>
+<a href="images/tint/244456.jpg"><img src="images/tint/thumbs/244456.jpg" alt="#244456"/></a>
+<a href="images/tint/0e3b66.jpg"><img src="images/tint/thumbs/0e3b66.jpg" alt="#0e3b66"/></a>
+<a href="images/tint/03517d.jpg"><img src="images/tint/thumbs/03517d.jpg" alt="#03517d"/></a>
 
 ## Sample usage
 
