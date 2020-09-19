@@ -19,14 +19,20 @@ Image composed of GK-2A, Himawari-8, GOES-16 and GOES-17 satellites.
 <img src="images/sample-images/thumbs/GOES-17.jpg" title="GOES-17" width="49%" /> 
 </a>
 
-# Himawari 8
+# Himawari 8 and GK-2A
 
 <a href="images/sample-images/Himawari-8.jpg">
-<img src="images/sample-images/thumbs/Himawari-8.jpg" title="Himawari 8"/> 
+<img src="images/sample-images/thumbs/Himawari-8.jpg" title="Himawari 8" width="49%"/> 
 </a>
 
-# GK-2A
-
 <a href="images/sample-images/GK-2A.jpg">
-<img src="images/sample-images/thumbs/GK-2A.jpg" title="GK-2A"/> 
+<img src="images/sample-images/thumbs/GK-2A.jpg" title="GK-2A" width="49%"/> 
+</a>
+
+# Custom reprojection
+
+Utilising imagery from Himawari-8 and GOES-16, this image uses Sanchez's virtual satellite feature to reproject the stitched image back to geostationary projection using a specified longitude.
+
+<a href="images/sample-images/KIWISAT.jpg">
+<img src="images/sample-images/thumbs/KIWISAT.jpg" title="KIWISAT" width="49%"/> 
 </a>
