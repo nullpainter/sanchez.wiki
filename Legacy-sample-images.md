@@ -1,4 +1,4 @@
-This is a gallery of images created via Sanchez. Click to embiggen.
+This is a gallery of images created via pre-1.0 versions of Sanchez. Click to embiggen.
 
 # Himawari 8
 
