@@ -1,8 +1,10 @@
   * [Home](./Home)
-  * [Migrating from earlier versions](./Migrating-from-earlier-versions)
+  * [Migrating](./Migrating)
   * Options
     * [Colour correction](./Options_Colour-correction)
+    * [Equirectangular projection](./Options_Equirectangular-projection)
     * [Haze](./Options_Haze)
+    * [Image resolutions](./Options_Image-resolutions)
   * [Sample images](./Sample-images)
 
 
