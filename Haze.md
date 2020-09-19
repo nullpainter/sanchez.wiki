@@ -2,5 +2,6 @@ Geostationary rendering - i.e., not providing the `reproject` mode - allows for 
 
 Examples:
 
-![No haze](https://github.com/nullpainter/sanchez/blob/master/Documentation/haze/thumbs/no-haze.jpg)
-![Maximum](https://github.com/nullpainter/sanchez/blob/master/Documentation/haze/thumbs/max-haze.jpg)
+<a href=/nullpainter/sanchez/blob/master/Documentation/haze/no-haze.jpg"><img src="D/nullpainter/sanchez/blob/master/Documentation/haze/thumbs/no-haze.jpg"  title="No haze"></a>
+
+<a href=/nullpainter/sanchez/blob/master/Documentation/haze/max-haze.jpg"><img src="D/nullpainter/sanchez/blob/master/Documentation/haze/thumbs/max-haze.jpg"  title="Maximum haze"></a>
