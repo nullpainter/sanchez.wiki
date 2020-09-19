@@ -1,6 +1,8 @@
-Geostationary rendering - i.e., not providing the `reproject` mode - allows for custom haze to be added to the image. Haze is added via the `-h / --haze` command-line argument, and can be between `0.0` and `1.0`. 
+Geostationary rendering - i.e., not providing the `reproject` mode - allows for custom haze to be added to the image. This is a subtle effect which simulates atmosphere and can give a bit more depth to the image.
 
-Examples:
+Haze is added via the `-h / --haze` command-line argument, and can be between `0.0` and `1.0`. 
 
-![No haze](https://github.com/nullpainter/sanchez/raw/master/Documentation/haze/thumbs/no-haze.jpg)
-![Maximum haze](https://github.com/nullpainter/sanchez/raw/master/Documentation/haze/thumbs/max-haze.jpg)
+Examples, with no haze and maximum haze:
+
+<a href="/nullpainter/sanchez/raw/master/Documentation/haze/no-haze.jpg"><img src="/nullpainter/sanchez/raw/master/Documentation/haze/thumbs/no-haze.jpg" alt="No haze" title="No haze"/></a>
+<a href="/nullpainter/sanchez/raw/master/Documentation/haze/max-haze.jpg"><img src="/nullpainter/sanchez/raw/master/Documentation/haze/thumbs/max-haze.jpg" alt="No haze" title="Maximum haze"/></a>
