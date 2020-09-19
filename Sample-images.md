@@ -31,7 +31,7 @@ Image composed of GK-2A, Himawari-8, GOES-16 and GOES-17 satellites.
 
 # Custom reprojection
 
-Utilising imagery from Himawari-8 and GOES-16, this image uses Sanchez's virtual satellite feature:
+Utilising imagery from Himawari-8 and GOES-16, this image uses Sanchez's virtual satellite feature to reproject the stitched image back to geostationary projection using a specified longitude.
 
 <a href="images/sample-images/KIWISAT.jpg">
 <img src="images/sample-images/thumbs/KIWISAT.jpg" title="KIWISAT" width="49%"/> 
