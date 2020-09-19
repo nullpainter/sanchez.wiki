@@ -1,34 +1,35 @@
-This is a gallery of images created via pre-1.0 versions of Sanchez. Click to embiggen.
+# Multiple satellite
+
+Image composed of GK-2A, Himawari-8, GOES-16 and GOES-17 satellites.
+
+<a href="images/sample-images/Equirectangular-stitched.jpg">
+<img src="images/sample-images/thumbs/Equirectangular-stitched.jpg" title="Stitched satellite imagery"/> 
+</a>
+
+
+# GOES-17
+
+<a href="images/sample-images/GOES-17.jpg">
+<img src="images/sample-images/thumbs/GOES-17-thumb.jpg" title="GOES-17"/> 
+</a>
+
+
+# GOES-16
+
+<a href="images/sample-images/GOES-16.JPG">
+<img src="images/sample-images/thumbs/GOES-16-thumb.jpg" title="GOES-16"/> 
+</a>
 
 # Himawari 8
 
-Relayed from GOES 17:
+Relayed from GOES-17:
 
-<a href="https://github.comimages/Himawari-8.jpg?raw=true">
-<img src="https://github.comimages/Himawari-8-thumb.jpg?raw=true" title="Himawari 8"/> 
+<a href="images/sample-images/Himawari-8.jpg">
+<img src="images/sample-images/thumbs/Himawari-8.jpg" title="Himawari 8"/> 
 </a>
 
 # GK-2A
 
-With and without overlay:
-
-<a href="https://github.comimages/GK-2A.jpg?raw=true">
-<img src="https://github.comimages/GK-2A-thumb.jpg?raw=true" title="GK-2A" align="left"/> 
-</a>
-
-<a href="https://github.comimages/GK-2A-Overlay.jpg?raw=true">
-<img src="https://github.comimages/GK-2A-Overlay-thumb.jpg?raw=true" title="GK-2A with overlay"/>
-</a>
-
-# GOES 17
-
-<a href="https://github.comimages/GOES-17.jpg?raw=true">
-<img src="https://github.comimages/GOES-17-thumb.jpg?raw=true" title="Himawari 8"/> 
-</a>
-
-
-# GOES 16
-
-<a href="https://github.comimages/GOES-16.JPG?raw=true">
-<img src="https://github.comimages/GOES-16-thumb.jpg?raw=true" title="Himawari 8"/> 
+<a href="images/sample-images/GK-2A.jpg">
+<img src="images/sample-images/thumbs/GK-2A.jpg" title="GK-2A"/> 
 </a>

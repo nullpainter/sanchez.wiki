@@ -2,9 +2,9 @@
   * [Migrating](./Migrating)
   * Options
     * [Colour correction](./Options%3A-Colour-correction)
+    * [Equirectangular](./Options%3A-Equirectangular)
     * [Haze](./Options%3A-Haze)
     * [Image resolutions](./Options%3A-Image-resolutions)
-    * [Equirectangular](./Options%3A-Equirectangular)
   * [Sample images](./Sample-images)
 
 

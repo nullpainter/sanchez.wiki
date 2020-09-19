@@ -7,16 +7,10 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md",
-      "Migrating.md",
-      "Options:-Colour-correction.md",
-      "Options:-Haze.md",
-      "Options:-Image-resolutions.md",
-      "Options:-Equirectangular.md",
-      "Sample-images.md"
+      "Home.md"
     ]
   },
-  "separator": ":",
+  "separator": ":-",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
