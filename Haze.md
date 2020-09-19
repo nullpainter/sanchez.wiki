@@ -3,5 +3,4 @@ Geostationary rendering - i.e., not providing the `reproject` mode - allows for 
 Examples:
 
 ![No haze](https://github.com/nullpainter/sanchez/blob/master/Documentation/haze/thumbs/no-haze.jpg)
-![Default](https://github.com/nullpainter/sanchez/blob/master/Documentation/haze/thumbs/default-haze.jpg)
 ![Maximum](https://github.com/nullpainter/sanchez/blob/master/Documentation/haze/thumbs/max-haze.jpg)
