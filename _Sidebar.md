@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Colour correction](./Colour-correction)
   * [Migrating from earlier versions](./Migrating-from-earlier-versions)
   * Options
     * [Colour correction](./Options_Colour-correction)
