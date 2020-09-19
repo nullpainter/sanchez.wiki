@@ -1,3 +1,5 @@
+This is a gallery of images created by Sanchez from IR satellite imagery. Click to emiggen.
+
 # Multiple satellite
 
 Image composed of GK-2A, Himawari-8, GOES-16 and GOES-17 satellites.
