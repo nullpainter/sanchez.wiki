@@ -6,3 +6,7 @@ Examples, with no haze and maximum haze:
 
 <a href="/nullpainter/sanchez/raw/master/Documentation/haze/no-haze.jpg"><img src="/nullpainter/sanchez/raw/master/Documentation/haze/thumbs/no-haze.jpg" alt="No haze" title="No haze"/></a>
 <a href="/nullpainter/sanchez/raw/master/Documentation/haze/max-haze.jpg"><img src="/nullpainter/sanchez/raw/master/Documentation/haze/thumbs/max-haze.jpg" alt="No haze" title="Maximum haze"/></a>
+
+## Sample usage
+
+`sanchez\sanchez -o output -s sample-images -h 1.0`
