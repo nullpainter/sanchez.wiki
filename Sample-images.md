@@ -8,6 +8,12 @@ Image composed of GK-2A, Himawari-8, GOES-16 and GOES-17 satellites.
 <img src="images/sample-images/thumbs/Equirectangular-stitched.jpg" title="Stitched satellite imagery"/> 
 </a>
 
+Same but with custom underlay:
+
+<a href="images/sample-images/Equirectangular-stitched-night.jpg">
+<img src="images/sample-images/thumbs/Equirectangular-stitched-night.jpg" title="Stitched satellite imagery"/> 
+</a>
+
 # GOES-16 and GOES-17
 
 <a href="images/sample-images/GOES-16.jpg">
