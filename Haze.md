@@ -9,4 +9,4 @@ Examples, with no haze and maximum haze:
 
 ## Sample usage
 
-`sanchez\sanchez -o output -s sample-images -h 1.0`
+`sanchez -o output -s sample-images -h 1.0`
