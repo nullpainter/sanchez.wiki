@@ -11,17 +11,15 @@ Image composed of GK-2A, Himawari-8, GOES-16 and GOES-17 satellites.
 # GOES-16 and GOES-17
 
 <a href="images/sample-images/GOES-16.jpg">
-<img src="images/sample-images/thumbs/GOES-16.jpg" title="GOES-16" width="50%"/> 
+<img src="images/sample-images/thumbs/GOES-16.jpg" title="GOES-16" width="49%"/> 
 </a>
 
 
 <a href="images/sample-images/GOES-17.jpg">
-<img src="images/sample-images/thumbs/GOES-17.jpg" title="GOES-17" width="50%" /> 
+<img src="images/sample-images/thumbs/GOES-17.jpg" title="GOES-17" width="49%" /> 
 </a>
 
-
 # Himawari 8
-
 
 <a href="images/sample-images/Himawari-8.jpg">
 <img src="images/sample-images/thumbs/Himawari-8.jpg" title="Himawari 8"/> 
