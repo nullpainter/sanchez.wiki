@@ -20,5 +20,6 @@ sanchez reproject -o output\stitched.jpg -s sample-images --mode stitch -T 2020-
 
 ### No underlay
 
-When rendering a single image with no no underlay and a .png output file is specified, an image transparency is rendered:
+When rendering a single image with no underlay and a .png output file is specified, the image is rendered on a transparent background.
 
+![Image with transparent background](images/sample-images/transparency.jpg)
