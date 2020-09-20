@@ -17,3 +17,8 @@ When stitching, a target timestamp must be provided. Images in the source direct
 ```
 sanchez reproject -o output\stitched.jpg -s sample-images --mode stitch -T 2020-08-30T03:50:20 -a
 ```
+
+### No underlay
+
+When rendering a single image with no no underlay and a .png output file is specified, an image transparency is rendered:
+
