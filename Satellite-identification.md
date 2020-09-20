@@ -14,4 +14,4 @@ Because the Himawari-8 and GK-2A images have a border around the disc that the G
 
 For example, a crop value of `0.007273` for an image of 2200px will result in a crop of 16px.
 
-`CropRange` defines the visible range of the satellite. If this is not documented, it can be set by eye by rendering the satellite image with reprojection and without autocrop. This range defines both cropping and optimal blending when stitching satellite imagery.
+`CropRange` defines the visible range of the satellite. If this is not documented, it can be set by eye by rendering the satellite image with (reprojection)[Options%3A-Reprojection] and without autocrop. This range defines both cropping and optimal blending when stitching satellite imagery.
