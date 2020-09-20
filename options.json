@@ -9,7 +9,7 @@
     "order": [
       "Home.md",
       "Sample-images.md",
-      "Options:-Equirectangular.md",
+      "Options:-Reprojection.md",
       "Options:-Image-resolutions.md",
       "Options:-Colour-correction.md",
       "Options:-Haze.md",

@@ -1,7 +1,7 @@
   * [Home](./Home)
   * [Sample images](./Sample-images)
   * Options
-    * [Equirectangular](./Options%3A-Equirectangular)
+    * [Reprojection](./Options%3A-Reprojection)
     * [Image resolutions](./Options%3A-Image-resolutions)
     * [Colour correction](./Options%3A-Colour-correction)
     * [Haze](./Options%3A-Haze)
