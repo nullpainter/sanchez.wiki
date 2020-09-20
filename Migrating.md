@@ -8,4 +8,4 @@ Sanchez pre-1.0 allowed an optional mask to be loaded. This mask was a JPEG file
 
 Sanchez pre-1.0 required an explicit underlay image to be provided. This is now optional, as Sanchez dynamically generates the underlay based on the identified satellite.
 
-The `-u / --underlay` argument is still available, however specifies the path to an equirectangular image, such as those in the [Blue Marble](https://visibleearth.nasa.gov/collection/1484/blue-marble) collection.
+The `-u / --underlay` argument is still available, however specifies the path to an equirectangular image, such as those in the [NASA Blue Marble](https://visibleearth.nasa.gov/collection/1484/blue-marble) collection.
