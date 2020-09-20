@@ -7,7 +7,14 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "Sample-images.md",
+      "Options:-Equirectangular.md",
+      "Options:-Image-resolutions.md",
+      "Options:-Colour-correction.md",
+      "Options:-Haze.md",
+      "Satellite-identification.md",
+      "Migrating.md"
     ]
   },
   "separator": ":-",
