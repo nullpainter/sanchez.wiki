@@ -27,7 +27,7 @@ If you already have a full colour composite, use the `-U / --nounderlay` mode co
 The following example also preserves the original 2km spatial resolution (5424x5424px image) by using the `-r 2` flag.
 
 ```
-sanchez reproject -s C:\images\goes17\fd\fc\2020-09-12\GOES17_FD_FC_20200912T210031Z.jpg -o output.jpg -ULa -r 2 -S 1
+sanchez reproject -s C:\images\goes17\fd\fc\2020-09-12\GOES17_FD_FC_20200912T210031Z.jpg -o output.jpg -ULa -r 2
 
 ```
 
