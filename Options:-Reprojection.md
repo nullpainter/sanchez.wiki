@@ -18,6 +18,19 @@ When stitching, a target timestamp must be provided. Images in the source direct
 sanchez reproject -o output\stitched.jpg -s sample-images --mode stitch -T 2020-08-30T03:50:20 -a
 ```
 
+### Full-colour
+
+If you already have a full colour composite, use the `-U / --nounderlay` mode combined with `-L / --noadjustlevels` to create an image which has no colour correction or underlay applied.
+
+<a href="images/Full-colour-reprojection.jpg"><img src="images/thumbs/Full-colour-reprojection.jpg" alt="Full-colour reprojection"/></a>
+
+The following example also preserves the orginal 2km spatial resolution (5424x5424px image) by using hte `-r 2` flag.
+
+```
+sanchez reproject -s C:\iamges\goes17\fd\fc\2020-09-12\GOES17_FD_FC_20200912T210031Z.jpg -o output.jpg -ULa -r 2
+
+```
+
 ### No underlay
 
 When rendering a single image with no underlay and a .png output file is specified, the image is rendered on a transparent background.
