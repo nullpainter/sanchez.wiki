@@ -22,7 +22,7 @@ sanchez reproject -o output\stitched.jpg -s sample-images --mode stitch -T 2020-
 
 If you already have a full colour composite, use the `-U / --nounderlay` mode combined with `-L / --noadjustlevels` to create an image which has no colour correction or underlay applied.
 
-<a href="images/Full-colour-reprojection.jpg"><img src="images/thumbs/Full-colour-reprojection.jpg" alt="Full-colour reprojection"/></a>
+<a href="images/sample-images/Full-colour-reprojection.jpg"><img src="images/sample-images/thumbs/Full-colour-reprojection.jpg" alt="Full-colour reprojection"/></a>
 
 The following example also preserves the orginal 2km spatial resolution (5424x5424px image) by using hte `-r 2` flag.
 
