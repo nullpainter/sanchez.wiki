@@ -4,7 +4,7 @@ In `reproject` mode, Sanchez reprojects geostationary IR images into plate carr√
 * Multiple satellite stitching
 * Timelapse stitching
 
-See [Reprojection] for options.
+See [Reprojection](Options%3A-Reprojection) for options.
 
 ## Sample usage
 
@@ -30,4 +30,8 @@ To create a stitched timelapse, use the `-I` / `--interval` option to specify th
 
 ```
 sanchez reproject -o output\stitched -s sample-images -I 60 -a
+```
+
+```
+sanchez reproject -o output\stitched -s sample-images -T 2020-08-30T03:50:20 -e 2020-09-30T00:00:20 -a
 ```
