@@ -14,18 +14,18 @@ The example below is without and with autocrop enabled:
 
 ![Image with and without autocropping](images/sample-images/autocrop.jpg)
 
-### No underlay
+## No underlay
 
 When rendering a single image with no underlay and a .png output file is specified, the image is rendered on a transparent background.
 
 ![Image with transparent background](images/sample-images/transparency.jpg)
 
+# Reprojection modes
+
 ## Individual image reprojection
 
 This mode takes one or more source images and performs reprojection.
 
-
-TODO document autostitching, nounderlay, tolerance.
 
 ## Sample usage
 
