@@ -12,22 +12,30 @@ sanchez\sanchez reproject -o output -s sample-images -a
 
 ### Stitching
 
-When stitching, a target timestamp must be provided. Images in the source directory are scanned and a single image per satellite with the closest timestamp is utilised.
+When stitching, a target timestamp must be provided. Images in the source directory are scanned and a single image per satellite with the closest timestamp is utilised. 
 
 ```
-sanchez reproject -o output\stitched.jpg -s sample-images --mode stitch -T 2020-08-30T03:50:20 -a
+sanchez reproject -o output\stitched.jpg -s sample-images -T 2020-08-30T03:50:20 -a
+```
+
+### Stitched timelapse
+
+To create a stitched timelapse, use the `-I` / `--interval` option to specify the interval in minutes between frames. The interval must be less than or equal to the tolerance. If a timestamp isn't specified with `-T`, all images in the source folder are targeted. An optional end timestamp may be specified with `-e` / `--endtimestamp`.
+
+```
+sanchez reproject -o output\stitched -s sample-images -I 60 -a
 ```
 
 ### Full-colour
 
 If you already have a full colour composite, use the `-U / --nounderlay` mode combined with `-L / --noadjustlevels` to create an image which has no colour correction or underlay applied.
 
-<a href="images/Full-colour-reprojection.jpg"><img src="images/thumbs/Full-colour-reprojection.jpg" alt="Full-colour reprojection"/></a>
+<a href="images/sample-images/Full-colour-reprojection.jpg"><img src="images/sample-images/thumbs/Full-colour-reprojection.jpg" alt="Full-colour reprojection"/></a>
 
-The following example also preserves the orginal 2km spatial resolution (5424x5424px image) by using hte `-r 2` flag.
+The following example also preserves the original 2km spatial resolution (5424x5424px image) by using the `-r 2` flag.
 
 ```
-sanchez reproject -s C:\iamges\goes17\fd\fc\2020-09-12\GOES17_FD_FC_20200912T210031Z.jpg -o output.jpg -ULa -r 2
+sanchez reproject -s C:\images\goes17\fd\fc\2020-09-12\GOES17_FD_FC_20200912T210031Z.jpg -o output.jpg -ULa -r 2
 
 ```
 
