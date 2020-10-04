@@ -3,6 +3,7 @@
   * [Input and output formats](./Input-and-output-formats)
   * Options
     * [Reprojection](./Options%3A-Reprojection)
+    * [Reprojection modes](./Options%3A-Reprojection-modes)
     * [Image resolutions](./Options%3A-Image-resolutions)
     * [Colour correction](./Options%3A-Colour-correction)
     * [Haze](./Options%3A-Haze)
