@@ -14,44 +14,19 @@ The example below is without and with autocrop enabled:
 
 ![Image with and without autocropping](images/sample-images/autocrop.jpg)
 
-## No underlay
+### No underlay
 
 When rendering a single image with no underlay and a .png output file is specified, the image is rendered on a transparent background.
 
 ![Image with transparent background](images/sample-images/transparency.jpg)
-
-# Reprojection modes
 
 ## Individual image reprojection
 
 This mode takes one or more source images and performs reprojection.
 
 
-## Sample usage
+TODO document autostitching, nounderlay, tolerance.
 
-### No stitching
-
-With the no-stitch mode, images in the source directory are reprojected and saved individually in the output directory.
-
-```
-sanchez\sanchez reproject -o output -s sample-images -a
-```
-
-### Stitching
-
-When stitching, a target timestamp must be provided. Images in the source directory are scanned and a single image per satellite with the closest timestamp is utilised. 
-
-```
-sanchez reproject -o output\stitched.jpg -s sample-images -T 2020-08-30T03:50:20 -a
-```
-
-### Stitched timelapse
-
-To create a stitched timelapse, use the `-I` / `--interval` option to specify the interval in minutes between frames. The interval must be less than or equal to the tolerance. If a timestamp isn't specified with `-T`, all images in the source folder are targeted. An optional end timestamp may be specified with `-e` / `--endtimestamp`.
-
-```
-sanchez reproject -o output\stitched -s sample-images -I 60 -a
-```
 
 ### Full-colour
 
