@@ -12,10 +12,18 @@ sanchez\sanchez reproject -o output -s sample-images -a
 
 ### Stitching
 
-When stitching, a target timestamp must be provided. Images in the source directory are scanned and a single image per satellite with the closest timestamp is utilised.
+When stitching, a target timestamp must be provided. Images in the source directory are scanned and a single image per satellite with the closest timestamp is utilised. 
 
 ```
 sanchez reproject -o output\stitched.jpg -s sample-images -T 2020-08-30T03:50:20 -a
+```
+
+### Stitched timelapse
+
+To create a stitched timelapse, use the `-I` / `--interval` option to specify the interval in minutes between frames. The interval must be less than or equal to the tolerance. If a timestamp isn't specified with `-T`, all images in the source folder are targeted. An optional end timestamp may be specified with `-e` / `--endtimestamp`.
+
+```
+sanchez reproject -o output\stitched -s sample-images -I 60 -a
 ```
 
 ### Full-colour
