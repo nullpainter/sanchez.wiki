@@ -1,4 +1,6 @@
-In `reproject` mode, Sanchez reprojects geostationary IR images into plate carrée projection. In this mode, the following additional options are available:
+In `reproject` mode, Sanchez reprojects geostationary IR images into plate carrée projection. See [Reprojection modes](Options%3A-Reprojection-modes) for details of the different reprojection options.
+
+In this mode, the following additional options are available:
 
 ## Autocrop
 
