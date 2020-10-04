@@ -32,6 +32,8 @@ To create a stitched timelapse, use the `-I` / `--interval` option to specify th
 sanchez reproject -o output\stitched -s sample-images -I 60 -a
 ```
 
+And with end timestamp:
+
 ```
 sanchez reproject -o output\stitched -s sample-images -T 2020-08-30T03:50:20 -e 2020-09-30T00:00:20 -a
 ```
