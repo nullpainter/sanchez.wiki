@@ -16,4 +16,6 @@ The following are based on using Sanchez in the `reproject` mode.
 |---------------------|---------|-------------| --------------------------------------------------------------------------------------------------
 | **Single source**   |         | File        | Satellite image composed with full-colour underlay, reprojected
 | **Multiple source** |         | Directory   | A single composed and reporojected image is created per source file, with filenames based on the source filenames
-| **Multiple source** | Stitch mode, timestamp   | File | A single composed, reprojected and blended image is created. Source images are expected contain images from multiple satellites. See [Reprojection](Options%3A-Reprojection) for details.
+| **Multiple source** | Timestamp   | File | A single composed, reprojected and blended image is created. Source images are expected contain images from multiple satellites. See [Reprojection](Options%3A-Reprojection) for details.
+| **Multiple source** | Interval, timestamp   | Directory | Multiple time-lapsed composed, reprojected and blended images are created. Source images are expected contain images from multiple satellites. See [Reprojection](Options%3A-Reprojection) for details.
+
