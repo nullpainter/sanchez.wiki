@@ -15,7 +15,7 @@ sanchez\sanchez reproject -o output -s sample-images -a
 When stitching, a target timestamp must be provided. Images in the source directory are scanned and a single image per satellite with the closest timestamp is utilised.
 
 ```
-sanchez reproject -o output\stitched.jpg -s sample-images --mode stitch -T 2020-08-30T03:50:20 -a
+sanchez reproject -o output\stitched.jpg -s sample-images -T 2020-08-30T03:50:20 -a
 ```
 
 ### Full-colour
