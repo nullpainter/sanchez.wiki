@@ -35,9 +35,9 @@ Same but with custom underlay:
 <img src="images/sample-images/thumbs/GK-2A.jpg" title="GK-2A" width="49%"/> 
 </a>
 
-# Custom reprojection
+# Virtual satellite
 
-Utilising imagery from Himawari-8 and GOES-16, this image uses Sanchez's virtual satellite feature to reproject the stitched image back to geostationary projection using a specified longitude.
+Utilising imagery from Himawari-8 and GOES-16, this image uses Sanchez's [virtual satellite](Virtual-satellite) feature to reproject the stitched image back to geostationary projection using a specified longitude.
 
 <a href="images/sample-images/KIWISAT.jpg">
 <img src="images/sample-images/thumbs/KIWISAT.jpg" title="KIWISAT" width="49%"/> 
