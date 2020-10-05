@@ -28,3 +28,13 @@ The following example also preserves the original 2km spatial resolution (5424x5
 sanchez reproject -s C:\images\goes17\fd\fc\2020-09-12\GOES17_FD_FC_20200912T210031Z.jpg -o output.jpg -ULa -r 2
 ```
 
+## Stitching options
+
+### Time tolerance
+
+Give a target timestamp, Sanchez identifies images which are either captured at or near the timestamp. The maximum time tolerance for determining whether an image is included is defined by `-d` / `--tolerance` and is specified in minutes. If no tolerance is provided, the default of 30 minutes is used.
+
+### Minimum satellite count
+
+Of particular use when producing a timelapse, the minimum number number of required satellites can be specified via `-m` / `--minsatellites`. When this is set, only images are produced which contain at least the specified number of satellites.
+
