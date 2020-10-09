@@ -2,6 +2,7 @@
   * [Sample images](./Sample-images)
   * [Input and output formats](./Input-and-output-formats)
   * Options
+    * [Timelapse](./Options%3A-Timelapse)
     * [Reprojection](./Options%3A-Reprojection)
     * [Image resolutions](./Options%3A-Image-resolutions)
     * [Colour correction](./Options%3A-Colour-correction)
