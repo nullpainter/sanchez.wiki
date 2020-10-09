@@ -73,9 +73,9 @@ Use `reproject` as the first argument to Sanchez to enable equirectangular repro
 ```
 
 
-### Sample usage
+## Sample usage
 
-#### Batch
+### Batch
 
 Sanchez automatically identifies target images based on known file prefixes, so to convert multiple images, just specify the input and output folders:
 
@@ -83,26 +83,25 @@ Sanchez automatically identifies target images based on known file prefixes, so 
 ./Sanchez -s "c:\images\Himawari8" -o Output
 ```
 
-#### Single image
+### Single image
 
 ```
 ./Sanchez -s "c:\images\Himawari8\**\Himawari8_FD_VS_20200727T005100Z.jpg" -o Output.jpg"
 ```
 
-#### Multiple satellite stitching with auto-crop
+### Multiple satellite stitching with auto-crop
 
 ```
 ./Sanchez reproject -s c:\images -o stitched.jpg --mode stitch -T 2020-08-30T03:50:20 -a
 ```
 
-#### Multiple satellite stitching with auto-crop and timelapse
+### Multiple satellite stitching with auto-crop and timelapse
 
 ```
 ./Sanchez reproject -s c:\images -o stitched.jpg --mode stitch -I 60 -a
 ```
 
-
-More examples are available in pages detailing specific options.
+More examples are available in the options pages.
 
 
 ## Tint formats
