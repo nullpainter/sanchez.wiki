@@ -19,7 +19,7 @@ When no start or end timestamp is specified, Sanchez uses the earliest and lates
 sanchez -o output\geostationary\timelapse -s output -I 60 -h 0.0 -b 1.1
 ```
 
-## Geostationary, start time only
+### Geostationary, start time only
 
 ```
 sanchez reproject -o output\equirectangular\timelapse -s output  -I 60 -T 2020-08-30T03:50:20 
