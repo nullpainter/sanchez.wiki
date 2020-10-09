@@ -1,15 +1,12 @@
-Timelapse rendering can be applied to stitched reprojected images, and to virtual satellite geostationary images.
+Timelapse rendering can be applied to stitched reprojected images and to virtual satellite geostationary images.
 
 Sanchez can either be provided a start time, an end time, both or none in order to render timelapses, together with the `-I / --interval` argument to specify the time interval in minutes between images.
 
 ## Timestamp format
 
-Timestamps are expected to be in the format `yyyy-MM-ddTHH:mm:ss` and are expected to be UTC.
+Timestamps are expected to be in the format `yyyy-MM-ddTHH:mm:ss` and in UTC, matching the standard date output of both `xrit-rx` and `geosproc`.
 
 For example, 2:30pm on the 9th of October 2020 UTC will be: `2020-10-09T14:30:00Z`
-
-In general, the timestamp matches the standard date output of both `xrit-rx` and `geosproc`.
-
 
 ## Examples
 
@@ -30,4 +27,6 @@ sanchez reproject -o output\equirectangular\timelapse -s output  -I 60 -T 2020-0
 
 ### Virtual satellite with rotation, start and end time
 
-sanchez\sanchez -o output\geostationary\timelapse -l 174.8860 -E 131 -s output -I 60 -T 2020-08-30T03:50:20 -e 2020-09-2T03:50:20 -f -h 0.0 -b 1.1 
+```
+sanchez -o output\geostationary\timelapse -l 174.8860 -E 131 -s output -I 60 -T 2020-08-30T03:50:20 -e 2020-09-2T03:50:20 -f -h 0.0 -b 1.1 
+```
