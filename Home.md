@@ -1,3 +1,6 @@
+Sanchez is a command-line application. It was designed for processing of greyscale IR images from geostationary satellites, however can also be used to [reproject full colour images](https://github.com/nullpainter/sanchez/wiki/Options%3A-Reprojection#full-colour-reprojection).
+
+Command-line arguments are UNIX-style and either short or long arguments can be used. For example, `-b1 --haze 2 -fa` is equivalent to `-b 1 -h 2 -f -a`.
 
 ## Usage
 
@@ -63,6 +66,8 @@
 
 ### Equirectangular projection
 
+Use `reproject` as the first argument to Sanchez to enable equirectangular reprojection mode.
+
 ```
   -a, --autocrop          (Default: false) Whether to create an automatically cropped image. 
 ```
@@ -97,7 +102,7 @@ Sanchez automatically identifies target images based on known file prefixes, so 
 ```
 
 
-More examples are available in the [wiki](https://github.com/nullpainter/sanchez/wiki).  
+More examples are available in pages detailing specific options.
 
 
 ## Tint formats
