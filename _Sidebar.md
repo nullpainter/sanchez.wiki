@@ -7,7 +7,6 @@
     * [Colour correction](./Options%3A-Colour-correction)
     * [Haze](./Options%3A-Haze)
     * [Reprojection modes](./Options%3A-Reprojection-modes)
-  * [Reprojection modes](./Reprojection-modes)
   * [Virtual satellite](./Virtual-satellite)
   * [Satellite identification](./Satellite-identification)
   * [Migrating](./Migrating)
