@@ -16,18 +16,18 @@ When no start or end timestamp is specified, Sanchez uses the earliest and lates
 
 
 ```
-sanchez -o output\geostationary\timelapse -s output -I 60 -h 0.0 -b 1.1
+sanchez -s output -o output\geostationary\timelapse -I 60 -h 0.0 -b 1.1
 ```
 
 ### Geostationary, start time only
 
 ```
-sanchez reproject -o output\equirectangular\timelapse -s output  -I 60 -T 2020-08-30T03:50:20 
+sanchez reproject -s output -o output\equirectangular\timelapse -I 60 -T 2020-08-30T03:50:20 
 ```
 
 ### Virtual satellite with rotation, start and end time
 
 See [Virtual satellite](Virtual-satellite) for more details on available options.
 ```
-sanchez -o output\geostationary\timelapse -l 174.8860 -E 131 -s output -I 60 -T 2020-08-30T03:50:20 -e 2020-09-2T03:50:20 -f -h 0.0 -b 1.1 
+sanchez -s output -o output\geostationary\timelapse -l 174.8860 -E 131 -I 60 -T 2020-08-30T03:50:20 -e 2020-09-2T03:50:20 -h 0.0 -b 1.1 
 ```
