@@ -27,6 +27,7 @@ sanchez reproject -o output\equirectangular\timelapse -s output  -I 60 -T 2020-0
 
 ### Virtual satellite with rotation, start and end time
 
+See [Virtual satellite](Virtual-satellite) for more details on available options.
 ```
 sanchez -o output\geostationary\timelapse -l 174.8860 -E 131 -s output -I 60 -T 2020-08-30T03:50:20 -e 2020-09-2T03:50:20 -f -h 0.0 -b 1.1 
 ```
