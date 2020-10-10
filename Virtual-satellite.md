@@ -6,7 +6,7 @@ See [Options: timelapse](Options%3A-Timelapse) for more details on on timelapse 
 
 ## Longitude sweep
 
-If an end longitude is provided (`-E` / `--endlongitude`) along with a [timelapse](Options%3A-Timelapse) argument, Sanchez will sweep the longitude with each time interval. By default, the longitude sweep is anticlockwise, however this may be inverted with `--inverse`.
+If an end longitude is provided (`-E` / `--endlongitude`) along with a [timelapse](Options%3A-Timelapse) argument, Sanchez will sweep the longitude across the time intervals. By default, the longitude sweep is anticlockwise, however this may be inverted with `--inverse`.
 
 ### Example
 ```
