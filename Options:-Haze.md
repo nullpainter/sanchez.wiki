@@ -4,8 +4,8 @@ Haze is added via the `-h / --haze` command-line argument, and can be between `0
 
 Examples, with no haze and maximum haze:
 
-<a href="haze/no-haze.jpg"><img src="haze/thumbs/no-haze.jpg" alt="No haze" title="No haze"/></a>
-<a href="haze/max-haze.jpg"><img src="haze/thumbs/max-haze.jpg" alt="No haze" title="Maximum haze"/></a>
+<a href="images/haze/no-haze.jpg"><img src="images/haze/thumbs/no-haze.jpg" alt="No haze" title="No haze"/></a>
+<a href="images/haze/max-haze.jpg"><img src="images/haze/thumbs/max-haze.jpg" alt="No haze" title="Maximum haze"/></a>
 
 ## Sample usage
 
