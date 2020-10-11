@@ -29,6 +29,8 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -o, --output            Required. Path to output file or folder
 
+  -O, --overlay           Path to optional overlay file
+
   -q, --quiet             (Default: false) Don't perform console output
 
   -r, --resolution        (Default: 4) Output spatial resolution in km; valid values are 2 or 4
