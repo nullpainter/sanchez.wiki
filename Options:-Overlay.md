@@ -1,4 +1,8 @@
-Image overlays can be applied to single geostationary and equirectangular projection, using the `-O / --overlay` argument. Note that overlays aren't yet supported for stitching or virtual satellite rendering.
+PNG overlays can be applied to single geostationary and equirectangular projection, using the `-O / --overlay` argument. It is assumed that the overlay file has transparency, otherwise the final image will be masked.
+
+## Limitations
+
+Overlays are currently supported for non-stitched rendering.
 
 Overlays are technically supported for batch rendering, however only a single overlay image is currently supported so this use case is suited only for rendering of static text.
 
