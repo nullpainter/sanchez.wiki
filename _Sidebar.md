@@ -7,6 +7,7 @@
     * [Image resolutions](./Options%3A-Image-resolutions)
     * [Colour correction](./Options%3A-Colour-correction)
     * [Haze](./Options%3A-Haze)
+    * [Overlay](./Options%3A-Overlay)
   * [Reprojection modes](./Reprojection-modes)
   * [Virtual satellite](./Virtual-satellite)
   * [Satellite identification](./Satellite-identification)
