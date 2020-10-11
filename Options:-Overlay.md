@@ -1,4 +1,4 @@
-PNG overlays can be applied to single geostationary and equirectangular projection, using the `-O / --overlay` argument. It is assumed that the overlay file has transparency, otherwise the final image will be masked.
+PNG overlays can be applied to single geostationary and equirectangular projection, using the `-O / --overlay` argument. It is assumed that the overlay file has transparency, otherwise the final image will be fully masked.
 
 ## Limitations
 
