@@ -35,6 +35,20 @@ Same but with custom underlay:
 <img src="images/sample-images/thumbs/GK-2A.jpg" title="GK-2A" width="49%"/> 
 </a>
 
+# Custom overlay
+
+<a href="images/overlay/overlay.jpg">
+<img src="images/overlay/thumbs/overlay.jpg" title="GK-2A with overlay" width="33%"/> 
+</a>
+
+<a href="images/overlay/overlay-eq.jpg">
+<img src="images/overlay/thumbs/overlay-eq.jpg" title="GK-2A with overlay" width="33%"/> 
+</a>
+<a href="images/overlay/overlay-eq-crop.jpg">
+<img src="images/overlay/thumbs/overlay-eq-crop.jpg" title="GK-2A with overlay" width="33%"/> 
+</a>
+
+
 # Virtual satellite
 
 Utilising imagery from Himawari-8 and GOES-16, this image uses Sanchez's [virtual satellite](Virtual-satellite) feature to reproject the stitched image back to geostationary projection using a specified longitude.
