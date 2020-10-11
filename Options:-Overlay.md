@@ -2,7 +2,7 @@ PNG overlays can be applied to single geostationary and equirectangular projecti
 
 ## Limitations
 
-Overlays are currently supported for non-stitched rendering.
+Overlays are supported for non-stitched rendering only.
 
 Overlays are technically supported for batch rendering, however only a single overlay image can be provided so this use case is suited only for rendering of static text or images.
 
