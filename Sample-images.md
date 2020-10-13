@@ -37,6 +37,8 @@ Same but with custom underlay:
 
 # Custom overlay
 
+Note that this feature will be removed in the next version, replaced by configurable CLUT (colour look-up table) support for all modes.
+
 <a href="images/overlay/overlay.jpg">
 <img src="images/overlay/thumbs/overlay.jpg" title="GK-2A with overlay" width="33%"/> 
 </a>
