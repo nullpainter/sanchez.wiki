@@ -1,6 +1,6 @@
 PNG overlays can be applied to single geostationary and equirectangular projection, using the `-O / --overlay` argument. It is assumed that the overlay file has transparency, otherwise the final image will be fully masked.
 
-Note that this feature will be removed in the next version, replaced by configurable CLUT (colour look-up table) support for all modes.
+**Note that this feature will be removed in the next version, replaced by configurable CLUT (colour look-up table) support for all modes.**
 
 ## Limitations
 
