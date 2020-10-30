@@ -14,7 +14,12 @@ This IR enhancement feature can be applied to all modes via the `-c / --clut <in
 
 # Intensity ranges
 
-IR images sent from geostationary satellites map pixel intensity to temperature. To simplify development, `Sanchez` uses a `0.0 - 1.0` intensity scale; `0` being the coldest temperature in the image, and `1.0` being the hottest. 
+IR images sent from geostationary satellites map pixel intensity to temperature. To simplify development, Sanchez uses a `0.0 - 1.0` intensity scale; `0` being the coldest temperature in the image, and `1.0` being the hottest. 
+
+# Custom gradients
+
+By default, a red to blue gradient is used. Alternative gradients may be used via the `-g / --gradient` argument, specifying the gradient path. 
+See [IR gradients](IR-gradients) for details on how to create a gradient file.
 
 # Sample usage
 
@@ -30,7 +35,7 @@ Full image replaced with CLUT using custom gradient:
 sanchez -o output\geostationary -s sample-images -c 0-1 -g Resources\Gradients\Purple-Yellow.json
 ```
 
-Partial temperature range replaced with CLUT
+Partial temperature range replaced with CLUT:
 ```
 sanchez -o output\geostationary -s sample-images -c 0.7-1
 ```
@@ -38,4 +43,4 @@ sanchez -o output\geostationary -s sample-images -c 0.7-1
 
 ## Caveats
 
-Due to the inaccuracies inherent in not mapping pixel intensity to temperature, this feature should not be used for scientific purposes. If you are wishing to accurately apply a clut to images created by GK-2A, see [GEO-KOMPSAT-2A IR Colour Enhancement](https://vksdr.com/gk-2a-ir-enhancement).
+Due to the inaccuracies inherent in not mapping pixel intensity to temperature, this feature should not be used for scientific purposes. If you are wishing to accurately apply a CLUT to images created by GK-2A, see [GEO-KOMPSAT-2A IR Colour Enhancement](https://vksdr.com/gk-2a-ir-enhancement).
