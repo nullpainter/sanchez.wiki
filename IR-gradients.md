@@ -27,7 +27,7 @@ Alternative gradient, defined in `Resources/Gradients/purple-yellow.json`:
 
 Gradient files contain a list of RGB tuples and positions ranging from 0.0 - 1.0. Each gradient file should ideally have at least two colours - one at position 0.0 and one colour at position 1.0.
 
-Colours are interpolated using CIE L*C*h for aesthetically pleasing results, so only key colours are required to be included.
+Colours are interpolated using CIE L\*C\*h for aesthetically pleasing results, so only key colours are required to be included.
 
 Example gradient file structure:
 
