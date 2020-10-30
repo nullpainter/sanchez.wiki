@@ -15,7 +15,7 @@ To use, you will need to update your Xplanet configuration to use the night unde
 </a>
 
 
-## Xplanet Configuration
+## Xplanet configuration
 
 Edit `xplanet/config/default` and add the following line to the `[earth]` section:
 
@@ -23,7 +23,7 @@ Edit `xplanet/config/default` and add the following line to the `[earth]` sectio
 night_map=night.jpg
 ```
 
-## Xplanet running
+## Xplanet sample usage
 
 ```
 xplanet -body earth -projection rectangular -num_times 1 -geometry 10848x5424 -output underlay.jpg
