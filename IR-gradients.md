@@ -8,7 +8,7 @@ sanchez -o output\geostationary -s sample-images -c 0-1 -g Resources\Gradients\P
 
 # Included gradients
 
-The following gradient definitions are included in Sanchez. If you have a gradient that you think is worthy of inclusion, [let me know!](https://github.com/nullpainter/sanchez/issues)!
+The following gradient definitions are included in Sanchez. If you have a gradient that you think is worthy of inclusion, [let me know](https://github.com/nullpainter/sanchez/issues)!
 
 ## Red/blue
 
