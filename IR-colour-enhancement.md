@@ -40,6 +40,11 @@ Partial temperature range replaced with CLUT:
 sanchez -o output\geostationary -s sample-images -c 0.7-1
 ```
 
+Partial temperature range replaced with CLUT and no underlay:
+```
+sanchez -o output\geostationary -s sample-images -Uc 0.7-1
+```
+
 
 ## Caveats
 
