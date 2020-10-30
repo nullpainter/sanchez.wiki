@@ -8,6 +8,12 @@ The day and night underlays bundled with Sanchez can be used by XPlanet to creat
 
 To use, you will need to update your configuration and replace the replace the `earth.jpg` and `night.jpg` in `xplanet/images` with the images below.
 
+## Sample output
+
+<a href="images/sample-images/day-night.jpg">
+<img src="images/sample-images/thumbs/day-night.jpg" title="Day/night underlay" width="40%" align="left"/> 
+</a>
+
 
 ## Configuration
 
