@@ -7,19 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md",
-      "Sample-images.md",
-      "Underlays.md",
-      "Input-and-output-formats.md",
-      "Options:-Timelapse.md",
-      "Options:-Reprojection.md",
-      "Options:-Image-resolutions.md",
-      "Options:-Colour-correction.md",
-      "Options:-Haze.md",
-      "Reprojection-modes.md",
-      "Virtual-satellite.md",
-      "Satellite-identification.md",
-      "Migrating.md"
+      "Home.md"
     ]
   },
   "separator": ":-",
