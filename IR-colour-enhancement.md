@@ -2,8 +2,14 @@ A colour lookup table (CLUT) can be used with Sanchez to use a false palette for
 
 This IR enhancement feature can be applied to all modes via the `-c / --clut <intensity>` argument.
 
-<img src="images/clut/thumbs/full.jpg" width="39%"/>
-<img src="images/clut/thumbs/partial.jpg" width="39%"/>
+<a href="images/clut/full.jpg">
+<img src="images/clut/thumbs/full.jpg" width="49%" alt="Full"/>
+</a>
+<a href="images/clut/partial.jpg">
+<img src="images/clut/thumbs/partial.jpg" width="49%" alt="Partial" />
+</a>
+<a href="images/clut/equirectangular.jpg">
+<img src="images/clut/thumbs/equirectangular.jpg" alt="Partial equirectangular"/>
 
 
 # Intensity ranges
