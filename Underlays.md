@@ -12,7 +12,7 @@ To use, replace the `earth.jpg` and `night.jpg` in `/usr/share/xplanet/images` w
 xplanet -body earth -projection rectangular -num_times 1 -geometry 10848x5424 -output underlay.jpg
 ```
 
-This combined day/night underlay may then be used by Sanchez using the `-u / --underlay` argument.
+This combined day/night output underlay image may then be used by Sanchez using the `-u / --underlay` argument.
 
 <a href="images/underlays/xplanet/day.jpg"><img src="images/underlays/xplanet/thumbs/day.jpg" alt="day"/></a>
 <a href="images/underlays/xplanet/night.jpg"><img src="images/underlays/xplanet/thumbs/night.jpg" alt="day"/></a>
