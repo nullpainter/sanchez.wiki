@@ -1,0 +1,18 @@
+A single day and night underlay from the [NASA Visible Earth](https://visibleearth.nasa.gov/collection/1484/blue-marble) collection are included with Sanchez.
+
+This section contains alternative underlays which may be used with Sanchez, or with companion tools.
+
+# XPlanet
+
+The day and night underlays bundled with Sanchez can be used by XPlanet to create composite day/night images. The underlays below are created by [mlavespere](https://github.com/mlavespere) to add better contrast between day and night.
+
+To use, replace the `earth.jpg` and `night.jpg` in `/usr/share/xplanet/images` with the images below and run:
+
+```
+xplanet -body earth -projection rectangular -num_times 1 -geometry 10848x5424 -output underlay.jpg
+```
+
+This combined day/night underlay may then be used by Sanchez using the `-u / --underlay` argument.
+
+<a href="images/underlays/day.jpg"><img src="images/underlays/thumbs/day.jpg" alt="day"/></a>
+<a href="images/underlays/night.jpg"><img src="images/underlays/thumbs/night.jpg" alt="day"/></a>
