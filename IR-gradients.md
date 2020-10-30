@@ -1,4 +1,4 @@
-When applying [IR colour enhancement](IR-colour-enhancement) using the `-c / --clut` option, a JSON gradient file is read and mapped to IR pixel intensity.
+When applying [IR colour enhancement](IR-colour-enhancement) using the `-c / --clut` option, a JSON gradient file is read and mapped to IR pixel intensity. To use a specific gradient, use `-g / --gradient` with the gradient's path.
 
 # Included gradients
 
