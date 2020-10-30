@@ -44,19 +44,18 @@ See [Underlays](Underlays) for replacement day/night underlay images and instruc
 </a>
 
 
-# Custom overlay
+# IR colour enhancement
 
-Note that this feature will be removed in the next version, replaced by configurable CLUT (colour look-up table) support for all modes.
+See [IR colour enhancement](ir-colour-enhancement) for details.
 
-<a href="images/overlay/overlay.jpg">
-<img src="images/overlay/thumbs/overlay.jpg" title="GK-2A with overlay" width="33%"/> 
+<a href="images/clut/full.jpg">
+<img src="images/clut/thumbs/full.jpg" width="49%" alt="Full"/>
 </a>
-
-<a href="images/overlay/overlay-eq.jpg">
-<img src="images/overlay/thumbs/overlay-eq.jpg" title="GK-2A with overlay" width="33%"/> 
+<a href="images/clut/partial.jpg">
+<img src="images/clut/thumbs/partial.jpg" width="49%" alt="Partial" />
 </a>
-<a href="images/overlay/overlay-eq-crop.jpg">
-<img src="images/overlay/thumbs/overlay-eq-crop.jpg" title="GK-2A with overlay" width="33%"/> 
+<a href="images/clut/equirectangular.jpg">
+<img src="images/clut/thumbs/equirectangular.jpg" alt="Partial equirectangular"/>
 </a>
 
 
