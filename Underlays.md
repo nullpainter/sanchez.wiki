@@ -4,6 +4,10 @@ This section contains alternative underlays which may be used with Sanchez, or w
 
 # XPlanet
 
+<a href="images/sample-images/day-night.jpg">
+<img src="images/sample-images/thumbs/day-night.jpg" title="Day/night underlay" width="40%"/> 
+</a>
+
 The day and night underlays bundled with Sanchez can be used by XPlanet to create composite day/night images. The underlays below are created by [mlavespere](https://github.com/mlavespere) to add better contrast between day and night.
 
 To use, you will need to update your configuration and replace the replace the `earth.jpg` and `night.jpg` in `xplanet/images` with the images below.
