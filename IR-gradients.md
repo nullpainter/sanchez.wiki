@@ -1,5 +1,11 @@
 When applying [IR colour enhancement](IR-colour-enhancement) using the `-c / --clut` option, a JSON gradient file is read and mapped to IR pixel intensity. To use a specific gradient, use `-g / --gradient` with the gradient's path.
 
+# Sample usage
+
+```
+sanchez -o output\geostationary -s sample-images -c 0-1 -g Resources\Gradients\Purple-Yellow.json
+```
+
 # Included gradients
 
 The following gradient definitions are included in Sanchez. If you have a gradient that you think is worthy of inclusion, [let me know!](https://github.com/nullpainter/sanchez/issues)!
