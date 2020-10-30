@@ -40,7 +40,7 @@ Same but with custom underlay:
 See [Underlays](Underlays) for replacement day/night underlay images and instructions for usage in XPlanet.
 
 <a href="images/sample-images/day-night.jpg">
-<img src="images/sample-images/thumbs/day-night.jpg" title="Day/night underlay" width="33%"/> 
+<img src="images/sample-images/thumbs/day-night.jpg" title="Day/night underlay" width="50%"/> 
 </a>
 
 
