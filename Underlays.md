@@ -1,4 +1,4 @@
-A single day and night underlay from the [NASA Visible Earth](https://visibleearth.nasa.gov/collection/1484/blue-marble) collection are included with Sanchez.
+Two equirectangular underlays from the [NASA Visible Earth](https://visibleearth.nasa.gov/collection/1484/blue-marble) collection are included with Sanchez; one daytime underlay, and one nighttime underlay.
 
 This section contains alternative underlays which may be used with Sanchez, or with companion tools.
 
