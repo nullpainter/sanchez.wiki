@@ -10,7 +10,7 @@ This IR enhancement feature can be applied to all modes via `-c / --clut <intens
 </a>
 <a href="images/clut/equirectangular.jpg">
 <img src="images/clut/thumbs/equirectangular.jpg" alt="Partial equirectangular"/>
-
+</a>
 
 # Intensity ranges
 
