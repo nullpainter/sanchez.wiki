@@ -32,5 +32,7 @@ If desired, a timestamp may be specified. See the Xplanet [README](http://xplane
 
 This combined day/night output underlay image may then be used by Sanchez using the `-u / --underlay` argument.
 
+## Underlays
+
 <a href="images/underlays/xplanet/day.jpg"><img src="images/underlays/xplanet/thumbs/day.jpg" alt="day"/></a>
 <a href="images/underlays/xplanet/night.jpg"><img src="images/underlays/xplanet/thumbs/night.jpg" alt="day"/></a>
