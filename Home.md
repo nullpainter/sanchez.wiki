@@ -11,17 +11,23 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -b, --brightness        (Default: 1) Brightness adjustment
 
+  -c, --clut              Apply CLUT to IR image for intensity range; e.g. 0.0-1.0
+
   -d, --tolerance         (Default: 30) Time tolerance in minutes in identifying suitable satellite images when combining
 
   -D, --definitions       Path to custom satellite definitions
 
   -e, --endtimestamp      End timestamp in UTC if stitching multiple files; e.g. 2020-12-20T23:00:30
 
+  -g, --gradient          Path to gradient configuration
+
   -i, --interpolation     (Default: B) Interpolation type. Valid values are N (nearest neighbour), B (bilinear)
 
   -I, --interval          Time interval in minutes between images when stitching
 
   -f, --force             (Default: false) Force overwrite existing output file
+
+  -g, --gradient          Path to gradient configuration
 
   -L, --noadjustlevels    (Default: false) Don't perform histogram equalisation on satellite imagery
 
