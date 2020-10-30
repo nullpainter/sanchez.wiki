@@ -35,6 +35,15 @@ Same but with custom underlay:
 <img src="images/sample-images/thumbs/GK-2A.jpg" title="GK-2A" width="49%"/> 
 </a>
 
+# Day/night underlay
+
+See [Underlays](Underlays) for replacement day/night underlay images and instructions for usage in XPlanet.
+
+<a href="images/sample-images/day-night.jpg">
+<img src="images/sample-images/thumbs/day-night.jpg" title="Day/night underlay" width="50%"/> 
+</a>
+
+
 # Custom overlay
 
 Note that this feature will be removed in the next version, replaced by configurable CLUT (colour look-up table) support for all modes.

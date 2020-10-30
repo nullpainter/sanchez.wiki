@@ -2,13 +2,20 @@ Two equirectangular underlays from the [NASA Visible Earth](https://visibleearth
 
 This section contains alternative underlays which may be used with Sanchez, or with companion tools.
 
-# XPlanet
+# XPlanet day/night
 
-The day and night underlays bundled with Sanchez can be used by XPlanet to create composite day/night images. The underlays below are created by [mlavespere](https://github.com/mlavespere) to add better contrast between day and night.
+The day and night underlays bundled with Sanchez can be used by [Xplanet](http://xplanet.sourceforge.net/) to create composite day/night images. The underlays below were created by [mlavespere](https://github.com/mlavespere) to add better contrast between day and night.
 
-To use, you will need to update your configuration and replace the replace the `earth.jpg` and `night.jpg` in `xplanet/images` with the images below.
+To use, you will need to update your Xplanet configuration to use the night underlay, and replace the replace the `earth.jpg` and `night.jpg` in `xplanet/images` with the images below.
 
-## Configuration
+## Sample output
+
+<a href="images/sample-images/day-night.jpg">
+<img src="images/sample-images/thumbs/day-night.jpg" title="Day/night underlay" width="40%" /> 
+</a>
+
+
+## Xplanet configuration
 
 Edit `xplanet/config/default` and add the following line to the `[earth]` section:
 
@@ -16,13 +23,16 @@ Edit `xplanet/config/default` and add the following line to the `[earth]` sectio
 night_map=night.jpg
 ```
 
-## Running
+## Xplanet sample usage
 
 ```
 xplanet -body earth -projection rectangular -num_times 1 -geometry 10848x5424 -output underlay.jpg
 ```
+If desired, a timestamp may be specified. See the Xplanet [README](http://xplanet.sourceforge.net/README) for more details.
 
 This combined day/night output underlay image may then be used by Sanchez using the `-u / --underlay` argument.
+
+## Underlays
 
 <a href="images/underlays/xplanet/day.jpg"><img src="images/underlays/xplanet/thumbs/day.jpg" alt="day"/></a>
 <a href="images/underlays/xplanet/night.jpg"><img src="images/underlays/xplanet/thumbs/night.jpg" alt="day"/></a>
