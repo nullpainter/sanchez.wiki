@@ -1,6 +1,6 @@
 Sanchez can use a colour lookup table (CLUT) to provide a false palette for part or all of the IR image, based on pixel intensity.
 
-This IR enhancement feature can be applied to all modes via the `-c / --clut <intensity>` argument.
+This IR enhancement feature can be applied to all modes via `-c / --clut <intensity>`.
 
 <a href="images/clut/full.jpg">
 <img src="images/clut/thumbs/full.jpg" width="49%" alt="Full"/>
@@ -18,7 +18,7 @@ IR images sent from geostationary satellites map pixel intensity to temperature.
 
 # Custom gradients
 
-By default, a red to blue hue gradient is used. Alternative gradients may be specified via the `-g / --gradient` argument, specifying the gradient path. 
+By default, a red to blue hue gradient is used. Alternative gradients may be specified via `-g / --gradient`, specifying the gradient path. 
 See [IR gradients](IR-gradients) for details on how to create a gradient file.
 
 # Sample usage
