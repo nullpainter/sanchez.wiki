@@ -60,5 +60,5 @@ This example results in the following interpolated gradient:
 
 # Resources
 
-* [Color Brewer](https://colorbrewer2.org/#type=sequential&scheme=YlGnBu&n=8) is a great source for sample map gradients
-* [Colorpicker for data](http://tristen.ca/hcl-picker/#/hlc/6/1/15534C/E2E062) is another excellent resource for creating custom gradients in the CIE colour space
+* [Color Brewer](https://colorbrewer2.org/#type=sequential&scheme=YlGnBu&n=8) is a great source for sample map gradients.
+* [Colorpicker for data](http://tristen.ca/hcl-picker/#/hlc/6/1/15534C/E2E062) is another excellent resource for creating custom gradients in the CIE colour space.
