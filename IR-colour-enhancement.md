@@ -18,7 +18,7 @@ IR images sent from geostationary satellites map pixel intensity to temperature.
 
 # Custom gradients
 
-By default, a red to blue hue gradient is used. Alternative gradients may be used via the `-g / --gradient` argument, specifying the gradient path. 
+By default, a red to blue hue gradient is used. Alternative gradients may be specified via the `-g / --gradient` argument, specifying the gradient path. 
 See [IR gradients](IR-gradients) for details on how to create a gradient file.
 
 # Sample usage
