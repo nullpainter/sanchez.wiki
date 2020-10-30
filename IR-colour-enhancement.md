@@ -1,4 +1,4 @@
-Sanchez can use a colour lookup table (CLUT) to provide a false palette for part or all of the IR image, based on intensity.
+Sanchez can use a colour lookup table (CLUT) to provide a false palette for part or all of the IR image, based on pixel intensity.
 
 This IR enhancement feature can be applied to all modes via the `-c / --clut <intensity>` argument.
 
