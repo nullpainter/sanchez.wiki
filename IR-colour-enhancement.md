@@ -14,7 +14,7 @@ This IR enhancement feature can be applied to all modes via the `-c / --clut <in
 
 # Intensity ranges
 
-IR images sent from geostationary satellites map pixel intensity to temperature. To simplify development, Sanchez uses a `0.0 - 1.0` intensity scale; `0` being the coldest temperature in the image, and `1.0` being the hottest. 
+IR images sent from geostationary satellites map pixel intensity to temperature. To simplify development, Sanchez uses a `0.0 - 1.0` intensity scale; `0` being the hottest temperature in the image, and `1.0` being the coldest. 
 
 # Custom gradients
 
