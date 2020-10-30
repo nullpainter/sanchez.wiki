@@ -14,14 +14,14 @@ The following gradient definitions are included in Sanchez. If you have a gradie
 
 This is the default gradient if none is specified via `-g / --gradient`. It's defined in `Resources/Gradients/red-blue.json`:
 
-<img src="images/gradients/gradient-blue-red.png" alt="Blue/red gradient"/>
+<img src="images/gradients/gradient-blue-red.png" alt="Blue/red gradient" width="100%"/>
 
 
 ## Purple/yellow
 
 Alternative gradient, defined in `Resources/Gradients/purple-yellow.json`:
 
-<img src="images/gradients/gradient-purple-yellow.png" alt="Purple/yellow gradient"/>
+<img src="images/gradients/gradient-purple-yellow.png" alt="Purple/yellow gradient" width="100%"/>
 
 # Custom gradients
 
@@ -53,9 +53,9 @@ Example gradient file structure:
 
 ```
 
-This example results in the following gradient:
+This example results in the following interpolated gradient:
 
-<img src="images/gradients/gradient-yellow-red.png" alt="Yellow/red gradient" />
+<img src="images/gradients/gradient-yellow-red.png" alt="Yellow/red gradient" width="100%"/>
 
 
 # Resources
