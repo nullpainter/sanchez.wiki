@@ -4,7 +4,7 @@ To write! Sorry! Take a look at the gradients in the `Resources\Gradients` folde
 
 ## `Resources/Gradients/red-blue.json` (default)
 
-<img src="images/gradients/gradient-blue-red.png" alt="Blue/red gradient" style="border-radius:5px"/>
+<img src="images/gradients/gradient-blue-red.png" alt="Blue/red gradient" style="border-radius:5px; width:100px"/>
 
 
 ## `Resources/Gradients/purple-yellow.json`
