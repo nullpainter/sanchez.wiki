@@ -14,5 +14,5 @@ xplanet -body earth -projection rectangular -num_times 1 -geometry 10848x5424 -o
 
 This combined day/night underlay may then be used by Sanchez using the `-u / --underlay` argument.
 
-<a href="images/underlays/day.jpg"><img src="images/underlays/thumbs/day.jpg" alt="day"/></a>
-<a href="images/underlays/night.jpg"><img src="images/underlays/thumbs/night.jpg" alt="day"/></a>
+<a href="images/underlays/xplanet/day.jpg"><img src="images/underlays/xplanet/thumbs/day.jpg" alt="day"/></a>
+<a href="images/underlays/xplanet/night.jpg"><img src="images/underlays/xplanet/thumbs/night.jpg" alt="day"/></a>
