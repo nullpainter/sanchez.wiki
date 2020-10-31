@@ -14,7 +14,10 @@ The example below is without and with autocrop enabled:
 
 When rendering a single image with no underlay and a .png output file is specified, the image is rendered on a transparent background.
 
-![Image with transparent background](images/sample-images/transparency.jpg)
+
+<img src="images/sample-images/transparency.jpg" alt="Image with transparent background" width="49%"/>
+<img src="images/sample-images/transparency-clut.jpg" alt="Image with transparent background and CLUT" width="49%"/>
+
 
 ## Full-colour reprojection
 
