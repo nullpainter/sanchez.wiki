@@ -51,7 +51,7 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -T, --timestamp         Target timestamp in UTC if stitching multiple files; e.g. 2020-12-20T23:00:30
 
-  -u, --underlay          Path to custom full-colour underlay image
+  -u, --underlay          Path to full-colour equirectangular underlay image
 
   -U, --nounderlay        If no underlay should be rendered
 
