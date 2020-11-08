@@ -70,6 +70,8 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -h, --haze              (Default: 0.2) Amount of haze to apply to image; valid values are between 0 (no haze) and 1 (full haze)
 
+  -O, --hazeopacity       (Default: 0.9) Opacity of haze; valid values are between 0 (transparent) and 1 (opaque)
+
   --inverse               (Default: false) If an end longitude is specified, invert standard Earth rotation
 ```
 
