@@ -9,6 +9,8 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 ```
   -h, --haze              (Default: 0.2) Amount of haze to apply to image; valid values are between 0 (no haze) and 1 (full haze)
 
+  -O, --hazeopacity       (Default: 0.9) Opacity of haze; valid values are between 0 (transparent) and 1 (opaque)
+
   -b, --brightness        (Default: 1) Brightness adjustment
 
   -c, --clut              Apply CLUT to IR image for intensity range; e.g. 0.0-1.0
@@ -49,7 +51,7 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -T, --timestamp         Target timestamp in UTC if stitching multiple files; e.g. 2020-12-20T23:00:30
 
-  -u, --underlay          Path to custom full-colour underlay image
+  -u, --underlay          Path to full-colour equirectangular underlay image
 
   -U, --nounderlay        If no underlay should be rendered
 
