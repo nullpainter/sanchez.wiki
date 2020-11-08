@@ -10,7 +10,7 @@ If an end longitude is provided (`-E` / `--endlongitude`) along with a [timelaps
 
 ### Example
 ```
-sanchez -s output -o output\geostationary\timelapse -l 174.8860 -E 131 -I 60 -h 0.0 -b 1.1 
+sanchez -s input -o output\geostationary\timelapse -l 174.8860 -E 131 -I 60 -h 0.0 -b 1.1 
 ```
 
 <a href="images/virtual/virtual-satellite.jpg">
