@@ -10,7 +10,7 @@ When stitching images, Sanchez needs to identify the closest satellite imagery b
 
 Sanchez normalises geostationary satellite imagery to be consistent with images received via GOES-R satellites. It is therefore technically possible for Sanchez to process images from any satellite, provided a suitable section is added to the `Resources\Satellites.json` file.
 
-Because the Himawari-8 and GK-2A images have a border around the disc that the GOES-16 and GOES-17 images lack, a `Crop` section is present. This specifies the ratio of pixels to be cropped for top, right, bottom and left edges respectively.
+Because the Himawari-8, GK-2A and Electro images have a border around the disc that the GOES-16 and GOES-17 images lack, a `Crop` section is present. This specifies the ratio of pixels to be cropped for top, right, bottom and left edges respectively.
 
 For example, a crop value of `0.007273` for an image of 2200px will result in a crop of 16px.
 
