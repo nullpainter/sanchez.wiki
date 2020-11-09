@@ -28,7 +28,7 @@ night_map=night.jpg
 ```
 xplanet -body earth -projection rectangular -num_times 1 -geometry 10848x5424 -output underlay.jpg
 ```
-If desired, a timestamp may be specified. See the Xplanet [README](http://xplanet.sourceforge.net/README) for more details.
+If desired, a timestamp may be specified using `-date YYYYMMDD.HHMMSS`. See the Xplanet [README](http://xplanet.sourceforge.net/README) for more details.
 
 This combined day/night output underlay image may then be used by Sanchez using the `-u / --underlay` argument.
 
