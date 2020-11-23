@@ -41,7 +41,7 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -q, --quiet             (Default: false) Don't perform console output
 
-  -r, --resolution        (Default: 4) Output spatial resolution in km; valid values are 2 or 4
+  -r, --resolution        (Default: 4) Output spatial resolution in km; valid values are 1, 2 or 4
 
   -s, --source            Required. Path to IR satellite image(s)
 
