@@ -1,4 +1,6 @@
-Timelapse rendering can be applied to stitched reprojected images and to virtual satellite geostationary images.
+Timelapse rendering can be applied to stitched reprojected images and to virtual satellite geostationary images. 
+
+Note that this option is for stitching only. If you are wishing to render a series of source images, just pass a source folder to Sanchez using `-s / --source`.
 
 Sanchez can either be provided a start time, an end time, both or none in order to render timelapses, together with the `-I / --interval` argument to specify the time interval in minutes between images.
 
