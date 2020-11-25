@@ -84,6 +84,8 @@ Use `reproject` as the first argument to Sanchez to enable equirectangular repro
 
 ```
   -a, --autocrop          (Default: false) Whether to create an automatically cropped image. 
+
+  --nocrop                (Default: false) If no cropping should be performed
 ```
 
 
