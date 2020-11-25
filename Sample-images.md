@@ -35,6 +35,12 @@ Same but with custom underlay:
 <img src="images/sample-images/thumbs/GK-2A.jpg" title="GK-2A" width="49%"/> 
 </a>
 
+GK-2A with country borders (thanks to [zhzhixi](/zhzhixi))
+<a href="images/sample-images/country-markers.jpg">
+<img src="images/sample-images/thumbs/country-markers.jpg" title="Country marmers" width="49%"/> 
+</a>
+
+
 # Day/night underlay
 
 See [Underlays](Underlays) for replacement day/night underlay images and instructions for usage in XPlanet.
