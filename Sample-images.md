@@ -1,4 +1,4 @@
-This is a gallery of images created by Sanchez from IR satellite imagery. Click to emiggen.
+This is a gallery of images created by Sanchez from IR satellite imagery. Click any to emiggen.
 
 # Multiple satellite
 
@@ -35,8 +35,9 @@ Same but with custom underlay:
 <img src="images/sample-images/thumbs/GK-2A.jpg" title="GK-2A" width="49%"/> 
 </a>
 
-<br>
-GK-2A with country borders (thanks to [zhzhixi](/zhzhixi))
+
+GK-2A with country borders (thanks to [zhzhixi](https://github.com/zhzhixi))
+
 <a href="images/sample-images/country-markers.jpg">
 <img src="images/sample-images/thumbs/country-markers.jpg" title="Country marmers" width="49%"/> 
 </a>
