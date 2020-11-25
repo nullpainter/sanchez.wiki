@@ -36,7 +36,7 @@ Same but with custom underlay:
 </a>
 
 
-GK-2A with country borders (thanks to [zhzhixi](https://github.com/zhzhixi))
+GK-2A with country borders (thanks to [zhzhixi](https://github.com/zhzhixi)):
 
 <a href="images/sample-images/country-markers.jpg">
 <img src="images/sample-images/thumbs/country-markers.jpg" title="Country marmers" width="49%"/> 
