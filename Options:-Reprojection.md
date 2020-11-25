@@ -10,6 +10,10 @@ The example below is without and with autocrop enabled:
 
 ![Image with and without autocropping](images/sample-images/autocrop.jpg)
 
+## No crop
+
+All modes support no cropping (`--nocrop`) to perform no cropping of the target image. With this mode enabled, the output image contains a full plate carrée projection and is suitable for reprojection to a globe using an external tool.
+
 ## No underlay
 
 When rendering a single image with no underlay and a .png output file is specified, the image is rendered on a transparent background.
