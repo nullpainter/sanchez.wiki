@@ -86,6 +86,11 @@ Use `reproject` as the first argument to Sanchez to enable equirectangular repro
   -a, --autocrop          (Default: false) Whether to create an automatically cropped image. 
 
   --nocrop                (Default: false) If no cropping should be performed
+
+  --lon                   Longitude range in degrees. format is min:max; e.g., -174:180
+
+  --lat                   Latitude range in degrees. format is min:max; e.g., -174:180
+
 ```
 
 
