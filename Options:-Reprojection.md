@@ -14,6 +14,14 @@ The example below is without and with autocrop enabled:
 
 All modes support no cropping (`--nocrop`) to perform no cropping of the target image. With this mode enabled, the output image contains a full plate carrée projection and is suitable for reprojection to a globe using an external tool.
 
+## Latitude / longitude crop
+
+All reprojection modes support custom latitude and/or longitude crop via `--lat` and `--long`. Both take an argument of the minimum and maximum values in degrees, of the format `<min>:<max>`, for example:
+
+```
+sanchez reproject -s C:\images\goes17\fd\fc\2020-09-12\GOES17_FD_FC_20200912T210031Z.jpg -o output.jpg --lat -33.6:-48 --lon 165.1:179.3
+```
+
 ## No underlay
 
 When rendering a single image with no underlay and a .png output file is specified, the image is rendered on a transparent background.
