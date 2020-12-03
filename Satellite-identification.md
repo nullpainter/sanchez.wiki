@@ -23,3 +23,13 @@ The `FilenamePrefix` and/or `FilenameSuffix` properties may be populated to disa
 ## IR inversion
 
 If the source IR image is inverted, set the `Invert` property to `true`.
+
+## Timestamps
+
+Sanchez supports the following filename formats. The leading and trailing capturing groups are used to match filename prefixes and suffixes, and the middle capturing group matches the date. 
+
+| Format | Expected timestamp format | Example |
+|--------|----------------------------|--------|
+| `(.*)([0-9]{6}_[0-9]{4})_(.*)\\..*` | `yyMMdd_HHmm` | `200830_0330_9.jpg` (no prefix) |
+| `(.*)_([0-9]{8}_[0-9]{6})(.*)\\..*` | `yyyyMMdd_HHmmss` | `IMG_FD_001_IR105_20200912_001006.jpg` |
+| `(.*)([0-9]{8}T[0-9]{6}Z)(.*)\\..*` | `yyyyMMddTHHmmssZ` | `GOES17_FD_CH13_20200830T033031Z.jpg` |
