@@ -24,7 +24,7 @@ The `FilenamePrefix` and/or `FilenameSuffix` properties may be populated to disa
 
 If the source IR image is inverted, set the `Invert` property to `true`.
 
-## Timestamps
+## Filename formats
 
 Sanchez supports the following filename formats. The leading and trailing capturing groups are used to match filename prefixes and suffixes, and the middle capturing group matches the date. 
 
