@@ -1,0 +1,13 @@
+Sanchez can process images created from all geostationary satellites. The following satellites have configuration defined in the `Resources\Satellites.json` file. To add or update satellites, see [Satellite identification](Satellite-identification).
+
+Support in the table below is largely based on the accuracy of the `Crop` bounds defined in the `Satellites.json` file. Please raise an [issue](https://github.com/nullpainter/sanchez/issues) or create a PR if you are able to provide more accurate crop values for any of these satellites. If you are able to source 1km spatial resolution images, these are preferable to use in order to gain accurate crop values. When using these images, use `-r 1` to ensure a 1km spatial resolution output, in combination with using the the higher resolution `world.200412.3x21600x10800.jpg` underlay via `-u`.
+
+
+| Satellite      | Support       | Notes  |
+| -------------  | ------------- | ------ |
+| GOES-17        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
+| GOES-16        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
+| Himawari-8     | High          |
+| GEO-KOMPSAT-2A | High          |
+| Elektro-L No.2 | Medium/high   | IR and visible supported with separate mappings. |
+| EWS-G1         | Preliminary   | Rough crop specified only. |
