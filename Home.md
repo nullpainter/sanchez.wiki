@@ -37,8 +37,6 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -o, --output            Required. Path to output file or folder
 
-  -O, --overlay           Path to optional overlay file
-
   -q, --quiet             (Default: false) Don't perform console output
 
   -r, --resolution        (Default: 4) Output spatial resolution in km; valid values are 1, 2 or 4
@@ -87,9 +85,9 @@ Use `reproject` as the first argument to Sanchez to enable equirectangular repro
 
   --nocrop                (Default: false) If no cropping should be performed
 
-  --lon                   Longitude range in degrees. format is min:max; e.g., -174:180
+  --lon                   Longitude range in degrees. format is min:max; e.g., 165.1:179.3
 
-  --lat                   Latitude range in degrees. format is min:max; e.g., -174:180
+  --lat                   Latitude range in degrees. format is min:max; e.g., -33.6:-48
 
 ```
 
