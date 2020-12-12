@@ -1,6 +1,6 @@
 # DLL errors on startup
 
-Sanchez uses a relatively new .NET feature to pack the application DLLs into the single executable. Occasionally, this causes issues when running Sanchez, even with no arguments:
+Sanchez uses a relatively new .NET feature to pack the application DLLs into the single Sanchez executable. Occasionally, this causes issues when running Sanchez, even with no arguments:
 
 ```
 C:\sanchez>sanchez
