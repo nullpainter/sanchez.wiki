@@ -10,7 +10,7 @@ Error:
     path: 'lib/netstandard2.0/JetBrains.Annotations.dll'
 ```
 
-If you encounter these errors, delete the `%temp%\.net\sanchez` directory.
+If you encounter errors of this nature, delete the `%temp%\.net\sanchez` directory and re-run Sanchez.
 
 # No files being processed
 
