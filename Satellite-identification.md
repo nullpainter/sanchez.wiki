@@ -16,6 +16,8 @@ Because the Himawari-8, GK-2A and Electro images have a border around the disc t
 
 For example, a crop value of `0.007273` for an image of 2200px will result in a crop of 16px. Typically, all four crop values will be the same, but they may be different if a horizontal or vertical offset is required.
 
+Images should be cropped so the image is tight at the equator.
+
 ## Filename prefix / suffix
 
 The `FilenamePrefix` and/or `FilenameSuffix` properties may be populated to disambiguate satellites. Both accept regular expressions.
