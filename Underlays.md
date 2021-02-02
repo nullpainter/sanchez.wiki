@@ -1,3 +1,5 @@
+Custom full colour underlay images can be used with Sanchez via `-u / --underlay`, specifying the path to the target image.
+
 Three equirectangular underlays from the [NASA Visible Earth](https://visibleearth.nasa.gov/collection/1484/blue-marble) collection are included with Sanchez:
 
 * 1km spatial resolution daytime
