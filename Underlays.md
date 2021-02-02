@@ -6,6 +6,11 @@ Three equirectangular underlays from the [NASA Visible Earth](https://visibleear
 
 This section contains alternative underlays which may be used with Sanchez, or with companion tools.
 
+## Alternate underlays
+
+Alternate underlays are published to a separate [Sanchez underlays](https://github.com/nullpainter/sanchez-underlays) repository.
+
+
 # XPlanet day/night
 
 The day and night underlays bundled with Sanchez can be used by [Xplanet](http://xplanet.sourceforge.net/) to create composite day/night images. The underlays below were created by [mlavespere](https://github.com/mlavespere) to add better contrast between day and night.
@@ -36,7 +41,4 @@ If desired, a timestamp may be specified using `-date YYYYMMDD.HHMMSS`. See the 
 
 This combined day/night output underlay image may then be used by Sanchez using the `-u / --underlay` argument.
 
-## Underlays
 
-<a href="images/underlays/xplanet/day.jpg"><img src="images/underlays/xplanet/thumbs/day.jpg" alt="day"/></a>
-<a href="images/underlays/xplanet/night.jpg"><img src="images/underlays/xplanet/thumbs/night.jpg" alt="day"/></a>
