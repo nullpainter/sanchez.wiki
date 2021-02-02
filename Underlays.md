@@ -6,7 +6,7 @@ Three equirectangular underlays from the [NASA Visible Earth](https://visibleear
 * 2km spatial resolution daytime
 * 1km spatial resolution nighttime
 
-This section contains alternative underlays which may be used with Sanchez, or with companion tools.
+This section details alternative underlays which may be used with Sanchez, or with companion tools.
 
 ## Alternate underlays
 
