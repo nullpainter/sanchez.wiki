@@ -25,4 +25,5 @@ Interactive bump-mapped 3D globe.
 
 [![Global composite experiment](https://yt-embed.herokuapp.com/embed?v=ZXaFaSOGjEk)](https://www.youtube.com/watch?v=ZXaFaSOGjEk "Global composite experiment")
 
+
 [![Global composite experiment](https://yt-embed.herokuapp.com/embed?v=HUCey_U2JMg)](https://www.youtube.com/watch?v=ZXaFaSOGjEk "Global composite experiment")
