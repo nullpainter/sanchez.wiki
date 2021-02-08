@@ -7,19 +7,19 @@ Currently, all images and videos here were produced by Carl Reinemann ([website]
 Global composite using Xplanet to create the day/night layer, with IR Imagery from GOES 16-17,GK2A, Himawari-8, EWS-G1, ElektroL2.
 
 <a href="https://github.com/nullpainter/sanchez/wiki/images/showcase/global-composite.jpg">
-https://github.com/nullpainter/sanchez/wiki/images/showcase/thumbs/global-composite.jpg
+<img src="https://github.com/nullpainter/sanchez/wiki/images/showcase/thumbs/global-composite.jpg">
 </a>
 
 GOES 16 with [custom underlay](https://github.com/nullpainter/sanchez-underlays/tree/main/reinemann) and specular highlights.
 
 <a href="https://github.com/nullpainter/sanchez/wiki/images/showcase/shiny.jpg">
-https://github.com/nullpainter/sanchez/wiki/images/showcase/thumbs/shiny.jpg
+<img src="https://github.com/nullpainter/sanchez/wiki/images/showcase/thumbs/shiny.jpg">
 </a>
 
 Interactive bump-mapped 3D globe.
 
 <a href="http://usradioguy.com/NOAA/3d/">
-https://github.com/nullpainter/sanchez/wiki/images/showcase/interactive.jpg"</a>
+<img src="https://github.com/nullpainter/sanchez/wiki/images/showcase/interactive.jpg"></a>
 
 
 Global composite experiments.
