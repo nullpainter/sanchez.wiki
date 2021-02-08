@@ -21,7 +21,7 @@ Interactive bump-mapped 3D globe. Image link goes to viewer.
 <img src="https://github.com/nullpainter/sanchez/wiki/images/showcase/interactive.jpg"></a>
 
 
-# Experimental videos
+# Experimental global composite videos
 
 [![Global composite experiment](https://yt-embed.herokuapp.com/embed?v=ZXaFaSOGjEk)](https://www.youtube.com/watch?v=ZXaFaSOGjEk "Global composite experiment")
 
