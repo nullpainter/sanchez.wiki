@@ -8,6 +8,7 @@
     "exclude": [],
     "order": [
       "Home.md",
+      "Showcase.md",
       "Sample-images.md",
       "Supported-satellites.md",
       "Underlays.md",
