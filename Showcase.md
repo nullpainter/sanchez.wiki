@@ -15,7 +15,7 @@ GOES 16 with [custom underlay](https://github.com/nullpainter/sanchez-underlays/
 </a>
 
 # Interactive globe
-Interactive bump-mapped 3D globe.
+Interactive bump-mapped 3D globe. Image link goes to viewer.
 
 <a href="http://usradioguy.com/NOAA/3d/">
 <img src="https://github.com/nullpainter/sanchez/wiki/images/showcase/interactive.jpg"></a>
