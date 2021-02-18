@@ -8,7 +8,7 @@ When stitching images, Sanchez needs to identify the closest satellite imagery b
 
 # Filename timestamps
 
-Timestamps in all geostationary filenames are UTC, with the exception of Elektro-L No.2 images which are in Russian Standard Time. When creating a stitched image using Electro, Sanchez will therefore choose images based on the converted UTC time, not the local time in the filename itself.
+Timestamps in all geostationary filenames are UTC, with the exception of Elektro-L No.2 images which are in Russian Standard Time. When creating a stitched image using Electro, Sanchez will choose images based on the converted UTC time, not the local time in the filename itself.
 
 # Custom satellite support
 
