@@ -18,7 +18,9 @@ sanchez\sanchez reproject -o output -s sample-images -a
 
 ### Stitching
 
-When stitching, a target timestamp must be provided. Images in the source directory are scanned and a single image per satellite with the closest timestamp is utilised. As noted at [Satellite identification](Satellite-identification#filename-timestamps), file timestamps are UTC with the exception of Electro-L no. 2 which are in Russian Standard Time. 
+When stitching, a target timestamp must be provided. Images in the source directory are scanned and a single image per satellite with the closest timestamp is utilised. 
+
+As noted at [Satellite identification](Satellite-identification#filename-timestamps), file timestamps are UTC with the exception of Electro-L no. 2 which are in Russian Standard Time. 
 
 ```
 sanchez reproject -o output\stitched.jpg -s sample-images -T 2020-08-30T03:50:20 -a
