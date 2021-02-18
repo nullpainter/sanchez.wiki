@@ -4,7 +4,11 @@ Sanchez matches satellite imagery to known satellites based on optional file pre
 
 File prefixes are registered in `Resources\Satellites.json`. If you have changed the default file prefix, you will need to edit the appropriate satellite definition.
 
-When stitching images, Sanchez needs to identify the closest satellite imagery based on the provided timestamp. This matching is performed by regular expressions in code. Currently, default filenames created by `goesproc` and `xrit-rx` are supported.
+When stitching images, Sanchez needs to identify the closest satellite imagery based on the provided timestamp. This matching is performed by regular expressions in code. Currently, default filenames created by `goesproc`, `xrit-rx` and Electro are supported.
+
+# Filename timestamps
+
+Timestamps in all geostationary filenames are UTC, with the exception of Elektro-L No.2 images which are in Russian Standard Time. When creating a stitched image using Electro, Sanchez will therefore choose images based on the converted UTC time, not the local time in the filename itself.
 
 # Custom satellite support
 
