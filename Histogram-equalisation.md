@@ -1,7 +1,5 @@
 By default, Sanchez applies histogram equalisation to satellite imagery in order to maximise contrast. Depending on the source of the image, the image channel and Sanchez composition mode, this equalisation may be turned off or adjusted.
 
-# Histogram comparison
-
 The images below show no histogram equalisation (via  `-L / --noadjustlevels`), default histogram equalisation, and adaptive histogram equalisation (`-A / --adaptivelevels`) for Himawari-8 and EWS-G1. Click to enlarge.
 
 Applying adaptive levels to a multi-satellite stitched image generally improves the overall image quality, however can result in areas of bloom. This is particularly noticeable when creating animations.
