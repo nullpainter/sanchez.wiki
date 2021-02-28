@@ -4,6 +4,7 @@
   * [Supported satellites](./Supported-satellites)
   * [Underlays](./Underlays)
   * [Input and output formats](./Input-and-output-formats)
+  * [Histogram equalisation](./Histogram-equalisation)
   * Options
     * [Timelapse](./Options%3A-Timelapse)
     * [Reprojection](./Options%3A-Reprojection)
