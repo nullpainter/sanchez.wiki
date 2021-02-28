@@ -33,6 +33,8 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -L, --noadjustlevels    (Default: false) Don't perform histogram equalisation on satellite imagery
 
+  -A, --adaptivelevels    (Default: false) Apply adaptive histogram equalisation
+
   -m, --minsatellites     Minimum number of satellites in images when stitching
 
   -o, --output            Required. Path to output file or folder
