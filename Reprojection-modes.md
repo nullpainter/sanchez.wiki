@@ -18,6 +18,10 @@ sanchez\sanchez reproject -o output -s sample-images -a
 
 ### Stitching
 
+<a href="images/sample-images/Equirectangular-stitched.jpg">
+<img src="images/sample-images/thumbs/Equirectangular-stitched.jpg" title="Stitched satellite imagery"/> 
+</a>
+
 When stitching, a target timestamp must be provided. Images in the source directory are scanned and a single image per satellite with the closest timestamp is utilised. 
 
 As noted at [Satellite identification](Satellite-identification#filename-timestamps), filename timestamps are UTC with the exception of Electro-L no. 2 which are Russian Standard Time. 
