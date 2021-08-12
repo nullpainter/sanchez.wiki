@@ -39,6 +39,8 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -o, --output            Required. Path to output file or folder
 
+  -F, --format            Output file format; valid values are png or jpg/jpeg
+
   -q, --quiet             (Default: false) Don't perform console output
 
   -r, --resolution        (Default: 4) Output spatial resolution in km; valid values are 0.5, 1, 2 or 4
