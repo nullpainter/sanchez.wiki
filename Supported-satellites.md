@@ -12,4 +12,6 @@ If you are able to source 1km spatial resolution images, these are preferable to
 | Himawari-8     | High          |
 | GEO-KOMPSAT-2A | High          |
 | Elektro-L No.2 | Medium/high   | IR and visible supported with separate mappings. |
-| EWS-G1         | Preliminary   | Rough crop specified only. |
+| EWS-G1/GOES-13 | Medium        | Rough crop specified only. |
+| GOES-14        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
+| GOES-15        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
