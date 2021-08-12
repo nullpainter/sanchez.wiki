@@ -4,6 +4,8 @@ Support in the table below is largely based on the accuracy of the `Crop` bounds
 
 If you are able to source 1km spatial resolution images, these are preferable to use in order to gain the most accurate crop values. When using 1km spatial resolution images, use `-r 1` to ensure matching output image sizes, in combination with using the the `world.200412.3x21600x10800.jpg` underlay via `-u`.
 
+If using 0.5 spatial resolution images, use `-r 0.5` and the 0.5km underlay from https://github.com/nullpainter/sanchez-underlays/tree/main/blue-marble
+
 
 | Satellite      | Support       | Notes  |
 | -------------  | ------------- | ------ |
