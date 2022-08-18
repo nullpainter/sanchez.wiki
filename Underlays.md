@@ -19,6 +19,8 @@ The day and night underlays bundled with Sanchez can be used by [Xplanet](http:/
 
 To use, you will need to update your Xplanet configuration to use the night underlay, and replace the replace the `earth.jpg` and `night.jpg` in `xplanet/images` with the images below.
 
+Note that Sanchez currently performs 2D blending of the underlay and satellite images and is therefore unable to adjust the IR image for night. For full control, it is recommended that an [equirectangular](../Options%3A-Reprojection) render is first created in Sanchez, and XPlanet used to create the 3D render.
+
 ## Sample output
 
 <a href="images/sample-images/day-night.jpg">
