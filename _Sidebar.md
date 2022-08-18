@@ -10,7 +10,7 @@
     * [Reprojection](./Options%3A-Reprojection)
     * [Image resolutions](./Options%3A-Image-resolutions)
     * [Colour correction](./Options%3A-Colour-correction)
-    * [Haze](./Options%3A-Haze)
+    * [Atmosphere](./Options%3A-Atmosphere)
   * [Reprojection modes](./Reprojection-modes)
   * [Virtual satellite](./Virtual-satellite)
   * [Satellite identification](./Satellite-identification)
