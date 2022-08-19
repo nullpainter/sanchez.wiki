@@ -33,7 +33,7 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -m, --minsatellites     Minimum number of satellites in images when stitching
 
-  -n                      Add gaussian noise to output image
+  -n                      Don't add gaussian noise to output image
 
   -o, --output            Required. Path to output file or folder
 
