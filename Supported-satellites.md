@@ -8,6 +8,7 @@ If using 0.5 spatial resolution images, use `-r 0.5` and the 0.5km underlay from
 
 | Satellite      | Support       | Notes  |
 | -------------  | ------------- | ------ |
+| GOES-18        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
 | GOES-17        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
 | GOES-16        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
 | Himawari-8     | High          |
