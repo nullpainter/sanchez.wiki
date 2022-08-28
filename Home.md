@@ -70,9 +70,9 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -E, --endlongitude      Target end longitude for timelapse geostationary satellite projection
 
-  -h, --haze              (Default: 0.5) Amount of atmosphere to apply to image; valid values are between 0 (no atmosphere) and 1 (full atmosphere)
+  -h, --haze              (Default: 0.6) Amount of atmosphere to apply to image; valid values are between 0 (no atmosphere) and 1 (full atmosphere)
 
-  -O, --hazeopacity       (Default: 0.5) Opacity of atmosphere; valid values are between 0 (transparent) and 1 (opaque)
+  -O, --hazeopacity       (Default: 0.6) Opacity of atmosphere; valid values are between 0 (transparent) and 1 (opaque)
 
   --inverse               (Default: false) If an end longitude is specified, invert standard Earth rotation
 ```
