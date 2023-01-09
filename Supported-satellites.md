@@ -8,12 +8,13 @@ If using 0.5 spatial resolution images, use `-r 0.5` and the 0.5km underlay from
 
 | Satellite      | Support       | Notes  |
 | -------------  | ------------- | ------ |
-| GOES-18        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
-| GOES-17        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
+| GOES-14        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
+| GOES-15        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
 | GOES-16        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
+| GOES-17        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
+| GOES-18        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
 | Himawari-8     | High          |
+| Himawari-9     | High          |
 | GEO-KOMPSAT-2A | High          |
 | Elektro-L No.2 | Medium/high   | IR and visible supported with separate mappings. |
 | EWS-G1/GOES-13 | Medium        | Rough crop specified only. |
-| GOES-14        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
-| GOES-15        | Complete      | GOES-R Reference documentation used to develop Sanchez. |
