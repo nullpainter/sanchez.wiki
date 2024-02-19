@@ -113,13 +113,13 @@ Sanchez automatically identifies target images based on known file prefixes, so 
 ### Multiple satellite stitching with auto-crop
 
 ```
-./Sanchez reproject -s c:\images -o stitched.jpg --mode stitch -T 2020-08-30T03:50:20 -a
+./Sanchez reproject -s c:\images -o stitched.jpg -T 2020-08-30T03:50:20 -a
 ```
 
 ### Multiple satellite stitching with auto-crop and timelapse
 
 ```
-./Sanchez reproject -s c:\images -o stitched.jpg --mode stitch -I 60 -a
+./Sanchez reproject -s c:\images -o stitched.jpg -I 60 -a
 ```
 
 More examples are available in the options pages.
