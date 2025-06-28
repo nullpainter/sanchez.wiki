@@ -37,6 +37,8 @@ Command-line arguments are UNIX-style and either short or long arguments can be 
 
   -o, --output            Required. Path to output file or folder
 
+  -p, --imagepaths        Path to image root path JSON file
+
   -F, --format            Output file format; valid values are png or jpg/jpeg
 
   -q, --quiet             (Default: false) Don't perform console output

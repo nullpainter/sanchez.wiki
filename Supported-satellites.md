@@ -17,4 +17,5 @@ If using 0.5 spatial resolution images, use `-r 0.5` and the 0.5km underlay from
 | Himawari-9     | High          |
 | GEO-KOMPSAT-2A | High          |
 | Elektro-L No.2 | Medium/high   | IR and visible supported with separate mappings. |
+| Elektro-L No.3 | Medium/high   | IR and visible supported with separate mappings. |
 | EWS-G1/GOES-13 | Medium        | Rough crop specified only. |

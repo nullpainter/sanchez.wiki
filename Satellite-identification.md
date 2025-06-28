@@ -1,6 +1,6 @@
 # Filename matching
 
-Sanchez matches satellite imagery to known satellites based on optional file prefix, optional file suffix, and, when stitching satellite images, by filename timestamp.
+Sanchez matches satellite imagery to known satellites based on optional file prefix, optional file suffix, and, when stitching satellite images, by filename timestamp. For images which have the same file structure across different satellites, an optional image root path file can be specified.
 
 File prefixes are registered in `Resources\Satellites.json`. If you have changed the default file prefix, you will need to edit the appropriate satellite definition.
 
@@ -13,6 +13,10 @@ Timestamps in all geostationary filenames are UTC, with the exception of Elektro
 # Custom satellite support
 
 Sanchez normalises geostationary satellite imagery to be consistent with images received via GOES-R satellites. It is therefore technically possible for Sanchez to process images from any satellite, provided a suitable section is added to the `Resources\Satellites.json` file.
+
+# Satellite disambiguation
+
+For source images which map to multiple satellites - currently, Elektro-L No.2 and Elektro-L No.3 - an optional JSON file can be specified which contains a map of satellite name and root directory. See [File disambiguation](./Options%3A-File-disambiguation) for details.
 
 ## Cropping
 

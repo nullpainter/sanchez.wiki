@@ -6,6 +6,7 @@
   * [Input and output formats](./Input-and-output-formats)
   * [Histogram equalisation](./Histogram-equalisation)
   * Options
+    * [File disambiguation](./Options%3A-File-disambiguation)
     * [Timelapse](./Options%3A-Timelapse)
     * [Reprojection](./Options%3A-Reprojection)
     * [Image resolutions](./Options%3A-Image-resolutions)
