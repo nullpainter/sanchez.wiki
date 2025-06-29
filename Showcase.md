@@ -2,7 +2,7 @@ Examples of creative uses of Sanchez, particularly in combination with other too
 
 # Global composite
 
-Global composite by [ZL1LAC](https://github.com/ZL1LAC), with IR imagery from GOES-18-19, Electro-L N2, GK-2A, Electro-L N3 and Himawari-9:
+Global composite by [ZL1LAC](https://github.com/ZL1LAC), with IR imagery from GOES-18-19, Electro-L N2, GK-2A, Electro-L N3 and Himawari-9 (18Mb):
 
 <a href="https://github.com/nullpainter/sanchez/wiki/images/showcase/global-composite-2.jpg">
 <img src="https://github.com/nullpainter/sanchez/wiki/images/showcase/thumbs/global-composite-2.jpg">
