@@ -1,6 +1,13 @@
-Examples of creative uses of Sanchez, particularly in combination with other tools. Currently, all images and videos here were produced by Carl Reinemann ([website](http://usradioguy.com/)).
+Examples of creative uses of Sanchez, particularly in combination with other tools. All images and videos were produced by Carl Reinemann ([website](http://usradioguy.com/)), unless otherwis specified.
 
 # Global composite
+
+Global composite by [ZL1LAC](https://github.com/ZL1LAC), with IR imagery from GOES-18-19, Electro-L N2, GK-2A, Electro-L N3 and Himawari-9:
+
+<a href="https://github.com/nullpainter/sanchez/wiki/images/showcase/global-composite-2.jpg">
+<img src="https://github.com/nullpainter/sanchez/wiki/images/showcase/thumbs/global-composite-2.jpg">
+</a>
+
 Using Xplanet to create the [day/night layer](https://github.com/nullpainter/sanchez/wiki/Underlays#xplanet-daynight), with IR imagery from GOES 16-17, GK-2A, Himawari-8, EWS-G1 and Elektro L2.
 
 <a href="https://github.com/nullpainter/sanchez/wiki/images/showcase/global-composite.jpg">
