@@ -8,6 +8,9 @@ Global composite by [ZL1LAC](https://github.com/ZL1LAC), with IR imagery from GO
 <img src="https://github.com/nullpainter/sanchez/wiki/images/showcase/thumbs/global-composite-2.jpg">
 </a>
 
+
+# Global composite with custom underlay
+
 Using Xplanet to create the [day/night layer](https://github.com/nullpainter/sanchez/wiki/Underlays#xplanet-daynight), with IR imagery from GOES 16-17, GK-2A, Himawari-8, EWS-G1 and Elektro L2.
 
 <a href="https://github.com/nullpainter/sanchez/wiki/images/showcase/global-composite.jpg">
