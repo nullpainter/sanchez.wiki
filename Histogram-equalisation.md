@@ -6,7 +6,7 @@ Applying adaptive levels to a <a href="https://github.com/nullpainter/sanchez/wi
 
 Histogram equalisation on images with low bit-depth can also increase noticeable colour banding and, when applied to visible-spectrum images where the Earth is only partially-illuminated, can result in image-wide artifacts.
 
-In general, images from Electro-L N2, EWS-G1 and GK-2A benefit from no histogram equalisation.
+In general, images from Electro-L N2/N3, EWS-G1 and GK-2A benefit from no histogram equalisation.
 
 <a href="https://github.com/nullpainter/sanchez/wiki/images/histogram/histogram-comparison.jpg">
 <img src="https://github.com/nullpainter/sanchez/wiki/images/histogram/thumbs/histogram-comparison.jpg" alt="Histogram mode comparison">
